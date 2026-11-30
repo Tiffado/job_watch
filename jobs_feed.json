@@ -581,7 +581,7 @@
     "title": "Consultant.e Data Expérimenté.e - Développement Régional Lille ",
     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000161756003",
     "first_seen": "2026-11-23",
-    "status": "new"
+    "status": "expired"
   },
   {
     "id": "https://jobs.smartrecruiters.com/SopraSteria1/744000159841050",
@@ -765,6 +765,14 @@
     "title": "Business Analyst Data senior H/F",
     "url": "https://jobs.smartrecruiters.com/nexton/744000164047463",
     "first_seen": "2026-11-27",
+    "status": "new"
+  },
+  {
+    "id": "https://jobs.smartrecruiters.com/SopraSteria1/744000164260288",
+    "company": "Sopra Steria",
+    "title": "Consultant.e Data Expérimenté.e - Développement Régional Lille ",
+    "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164260288",
+    "first_seen": "2026-11-30",
     "status": "new"
   }
 ]
