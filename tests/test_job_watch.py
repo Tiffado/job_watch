@@ -25,7 +25,8 @@ class TitleFilterTest(unittest.TestCase):
     def test_rejects_other_roles(self):
         for title in ["Senior Data Scientist", "Data Analyst", "Director, Data Partnerships",
                       "Account Executive, Unstructured Data", "Data Center Controls Engineer",
-                      "Coordinateur Maintenance en Datacentre", "Data Engineer Intern", "Product Owner Data"]:
+                      "Coordinateur Maintenance en Datacentre", "Data Engineer Intern", "Product Owner Data",
+                      "Junior Data Engineer (f/h/n)", "Data Platform Engineering Manager"]:
             self.assertFalse(jw.matches_keywords(title), title)
 
 
@@ -86,6 +87,14 @@ class UpdateFeedTest(unittest.TestCase):
         self.assertEqual(len(new), 1)
         self.assertEqual(new[0]["company"], "Acme")
         self.assertEqual(new[0]["source"], "Jobicy")
+
+    def test_company_name_variants_are_the_same_offer(self):
+        self.assertEqual(jw.dedup_key("Scalian", "Data Engineer (H/F) - Lille"),
+                         jw.dedup_key("Scalian SAS", "Data Engineer (H/F) - Lille"))
+        self.assertEqual(jw.dedup_key("Decathlon Technology", "Data Engineer Confirmed - Core Data Product(f/m/d)"),
+                         jw.dedup_key("Decathlon Digital FR", "Data Engineer Confirmed - Core Data Product (f/m/d)"))
+        self.assertEqual(jw.dedup_key("Groupe SII", "Data Engineer (F/H)"), jw.dedup_key("SII Group", "Data Engineer F/H"))
+        self.assertNotEqual(jw.dedup_key("Capgemini", "Data Engineer"), jw.dedup_key("Scalian", "Data Engineer"))
 
     def test_france_version_kept_when_posted_per_country(self):
         offers = [job("Data Engineer", "Europe", remote=True), job("Data Engineer", "France", remote=True)]

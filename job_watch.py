@@ -70,7 +70,7 @@ ENGINEERING_ROLE = re.compile(
 OTHER_ROLE = re.compile(
     r"\b(director|directeur|directrice|vp|vice president|head of|chief|account executive|sales"
     r"|commercial|recruiter|scientist|analyst|analyste|product owner|product manager"
-    r"|project manager|chef de projet|gouvernance|governance|steward|qa|marketing)\b",
+    r"|project manager|chef de projet|gouvernance|governance|steward|qa|marketing|manager|junior)\b",
     re.IGNORECASE,
 )
 
@@ -159,11 +159,25 @@ def is_relevant(job: dict, source: dict) -> bool:
     return in_lille or is_full_remote_from_france(job)
 
 
+# Mots qui ne distinguent pas une société d'une autre ("Groupe SII", "Scalian SAS").
+COMPANY_NOISE = {"groupe", "group", "sas", "sa", "sarl", "the", "le", "la", "les"}
+# Marqueurs de genre en fin d'intitulé : (H/F), F/H/N, (x/f/m)…
+GENDER_MARK = re.compile(r"\(?\b[hfmwxnd](\s*/\s*[hfmwxnd]){1,2}\b\)?")
+
+
+def normalize(text: str) -> list:
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
+    return re.findall(r"[a-z0-9]+", GENDER_MARK.sub(" ", text))
+
+
 def dedup_key(company: str, title: str) -> str:
-    """Société + intitulé normalisés, pour reconnaître une offre vue par plusieurs sources."""
-    text = unicodedata.normalize("NFKD", f"{company} {title}").encode("ascii", "ignore").decode().lower()
-    text = re.sub(r"\((h|f|m|w|x|n)[/ ]?(h|f|m|w|x|n)?[/ ]?(h|f|m|w|x|n|d)?\)", " ", text)
-    return " ".join(re.findall(r"[a-z0-9]+", text))
+    """Clé d'une offre vue par plusieurs sources : nom principal de la société + intitulé.
+
+    Seul le premier mot distinctif de la société est gardé, car les agrégateurs
+    l'écrivent souvent autrement ("Scalian SAS", "Decathlon Digital FR").
+    """
+    company_words = [w for w in normalize(company) if w not in COMPANY_NOISE]
+    return " ".join(company_words[:1] + normalize(title))
 
 
 # ---------------------------------------------------------------------------
