@@ -557,7 +557,7 @@
     "title": "Data Steward - Corporate Operations RH (f/m/d)",
     "url": "https://job-boards.eu.greenhouse.io/decathlontechnology/jobs/5043535101",
     "first_seen": "2026-11-20",
-    "status": "new"
+    "status": "expired"
   },
   {
     "id": "https://careers.manomano.jobs/en-GB/jobs/8672799-senior-data-analyst-scientist-m-w",
@@ -573,7 +573,7 @@
     "title": "Data Steward - Corporate Operations Finance (f/m/d)",
     "url": "https://job-boards.eu.greenhouse.io/decathlontechnology/jobs/5043720101",
     "first_seen": "2026-11-21",
-    "status": "new"
+    "status": "expired"
   },
   {
     "id": "https://jobs.smartrecruiters.com/SopraSteria1/744000161756003",
@@ -661,7 +661,7 @@
     "title": "Data Officer H/F",
     "url": "https://jobs.smartrecruiters.com/scalian/744000112210571",
     "first_seen": "2026-11-23",
-    "status": "new"
+    "status": "expired"
   },
   {
     "id": "https://jobs.smartrecruiters.com/magellan/744000159573738",
@@ -677,7 +677,7 @@
     "title": "Data Analyst H/F",
     "url": "https://jobs.smartrecruiters.com/nexton/744000160912589",
     "first_seen": "2026-11-23",
-    "status": "new"
+    "status": "expired"
   },
   {
     "id": "https://jobs.smartrecruiters.com/nexton/744000160899389",
@@ -717,7 +717,7 @@
     "title": "Senior Data Analyst - Business Performance UK & US ",
     "url": "https://jobs.ashbyhq.com/backmarket/3f405891-e2e9-4943-877d-f9c97096908e",
     "first_seen": "2026-11-23",
-    "status": "new"
+    "status": "expired"
   },
   {
     "id": "https://careers.manomano.jobs/en-GB/jobs/8672799-senior-data-analyst-scientist",
@@ -725,7 +725,7 @@
     "title": "Senior Data Analyst/Scientist",
     "url": "https://careers.manomano.jobs/en-GB/jobs/8672799-senior-data-analyst-scientist",
     "first_seen": "2026-11-23",
-    "status": "new"
+    "status": "expired"
   },
   {
     "id": "https://jobs.smartrecruiters.com/kiabi/744000163457170",
@@ -749,7 +749,7 @@
     "title": "Senior Product Manager (DataFetch)",
     "url": "https://jobs.lever.co/pigment/88f179ca-b73b-4143-8d06-ed47300b53d7",
     "first_seen": "2026-11-25",
-    "status": "new"
+    "status": "expired"
   },
   {
     "id": "https://jobs.smartrecruiters.com/nexton/744000164048899",
@@ -757,7 +757,7 @@
     "title": "Product Manager Data H/F",
     "url": "https://jobs.smartrecruiters.com/nexton/744000164048899",
     "first_seen": "2026-11-27",
-    "status": "new"
+    "status": "expired"
   },
   {
     "id": "https://jobs.smartrecruiters.com/nexton/744000164047463",
@@ -765,7 +765,7 @@
     "title": "Business Analyst Data senior H/F",
     "url": "https://jobs.smartrecruiters.com/nexton/744000164047463",
     "first_seen": "2026-11-27",
-    "status": "new"
+    "status": "expired"
   },
   {
     "id": "https://jobs.smartrecruiters.com/SopraSteria1/744000164260288",
@@ -774,5 +774,89 @@
     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164260288",
     "first_seen": "2026-11-30",
     "status": "new"
+  },
+  {
+    "id": "https://job-boards.greenhouse.io/dataiku/jobs/6270038004",
+    "company": "Dataiku",
+    "title": "Sr Data Platform Engineer",
+    "url": "https://job-boards.greenhouse.io/dataiku/jobs/6270038004",
+    "first_seen": "2026-12-01",
+    "status": "new"
+  },
+  {
+    "id": "https://jobs.lever.co/jobgether/f48601b3-57a9-4106-a13c-dbf1a5a9657c",
+    "company": "Jobgether",
+    "title": "Azure Data Engineer with Databricks & PySpark",
+    "url": "https://jobs.lever.co/jobgether/f48601b3-57a9-4106-a13c-dbf1a5a9657c",
+    "first_seen": "2026-12-01",
+    "status": "new"
+  },
+  {
+    "id": "https://jobs.lever.co/jobgether/34624a07-aadb-410d-8c64-e6ccfebdcca6",
+    "company": "Jobgether",
+    "title": "Sr Data Platform Engineer",
+    "url": "https://jobs.lever.co/jobgether/34624a07-aadb-410d-8c64-e6ccfebdcca6",
+    "first_seen": "2026-12-01",
+    "status": "new"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting",
+    "company": "Sezzle",
+    "title": "Senior Data Engineer, Credit Reporting",
+    "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "We Work Remotely",
+    "snippet": "Headquarters: Turkey URL: https://sezzle.com The salary range for this role is $4,500 - $6,000 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just tra"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/upstart-senior-data-platform-engineer",
+    "company": "Upstart",
+    "title": "Senior Data Platform Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/upstart-senior-data-platform-engineer",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "We Work Remotely",
+    "snippet": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with b"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer-data-lakes",
+    "company": "Fivetran ",
+    "title": "Principal Software Engineer, Data Lakes",
+    "url": "https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer-data-lakes",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "We Work Remotely",
+    "snippet": "Headquarters: Remote, Germany, EMEA From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly "
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/stability-ai-staff-software-engineer-data",
+    "company": "Stability AI",
+    "title": "Staff Software Engineer, Data",
+    "url": "https://weworkremotely.com/remote-jobs/stability-ai-staff-software-engineer-data",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "We Work Remotely",
+    "snippet": "Headquarters: Remote The Team The Data team builds and runs the systems that make Stability AI's data usable, both to operate the business and to train our models. We're a small, collaborative team that works closely with Finance, Marketing, SRE, Security, Product and Research. We focus on outcomes rather than hours, and you'll have deep technical access and the freedom to build. Our stack: AWS (S"
+  },
+  {
+    "id": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
+    "company": "Lemon.io",
+    "title": "Senior Data Engineer",
+    "url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Remotive",
+    "snippet": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior React Full-stack Engineers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contra"
+  },
+  {
+    "id": "https://jobicy.com/jobs/164676-senior-staff-software-engineer-data-pipeline",
+    "company": "Bloomreach",
+    "title": "Senior/Staff Software Engineer, Data Pipeline",
+    "url": "https://jobicy.com/jobs/164676-senior-staff-software-engineer-data-pipeline",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jobicy",
+    "snippet": "Bloomreach is building the world’s premier agentic platform for personalization.We’re revolutionizing how businesses connect with their customers, building and deploying AI agents to personalize the entire customer journey. We're taking autonomous search mainstream, making product discovery more intuitive and conversational for customers, and more profitable for businesses. We’re making conversati"
   }
 ]
