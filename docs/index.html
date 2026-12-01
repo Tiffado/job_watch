@@ -177,6 +177,27 @@
   .card.match-moyen   { border-left-color: #b86a00; }
   .card.match-faible  { border-left-color: #b3432f; }
   .card.match-hors    { border-left-color: #8a8474; }
+  /* Étiquettes du verdict : texte foncé sur fond clair, lisibles au soleil. */
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 6px 0 4px;
+  }
+  .tag {
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 6px;
+    border: 1px solid transparent;
+    white-space: nowrap;
+  }
+  .tag-city    { background: #eef2f8; color: #1f3864; border-color: #cfd9e8; }
+  .tag-remote  { background: #e3f2ea; color: #1e5c3d; border-color: #b9dcc8; }
+  .tag-hybrid  { background: #fdf1dc; color: #7a4a00; border-color: #efd4a3; }
+  .tag-onsite  { background: #f1ece1; color: #5e584a; border-color: #ddd5c4; }
+  .tag-esn     { background: #fbe4e0; color: #8c2d1c; border-color: #efc2b9; }
+  .tag-english { background: #ece6f6; color: #4b2d7f; border-color: #d4c7ea; }
   .match-pill {
     float: right;
     margin-left: 8px;
@@ -692,6 +713,7 @@ function render() {
       ${renderMatchPill(job, match)}
       <div class="company">${escapeHtml(job.company)}${isExpired ? '<span class="badge-expired">Expirée</span>' : ""}${isApplied ? '<span class="badge-applied">Postulé</span>' : ""}</div>
       <h2>${escapeHtml(job.title)}</h2>
+      ${renderTags(job)}
       <div class="meta">Vu le ${job.first_seen || "?"}${isExpired ? " · n'est plus en ligne" : ""}</div>
       <a class="open-link" href="${job.url}" target="_blank" rel="noopener">Voir l'offre →</a>
       <div class="analyze-row">
@@ -742,6 +764,25 @@ function matchLevel(job) {
 }
 
 // Une pastille est toujours affichée : niveau de match, ou raison de son absence.
+// Étiquettes du verdict quotidien : ville, mode de travail, ESN, anglais.
+const WORK_MODES = {
+  remote: { label: "100 % télétravail", cls: "tag-remote" },
+  hybrid: { label: "Hybride", cls: "tag-hybrid" },
+  onsite: { label: "Sur site", cls: "tag-onsite" },
+};
+
+function renderTags(job) {
+  const tags = batchMatches[job.id]?.tags;
+  if (!tags) return "";
+  const chips = [];
+  if (tags.city) chips.push(`<span class="tag tag-city">📍 ${escapeHtml(tags.city)}</span>`);
+  const mode = WORK_MODES[tags.work_mode];
+  if (mode) chips.push(`<span class="tag ${mode.cls}">${mode.label}</span>`);
+  if (tags.esn) chips.push(`<span class="tag tag-esn">ESN</span>`);
+  if (tags.english) chips.push(`<span class="tag tag-english">Anglais</span>`);
+  return chips.length ? `<div class="tags">${chips.join("")}</div>` : "";
+}
+
 function renderMatchPill(job, match) {
   if (match) return `<span class="match-pill match-${match.key}">${match.label}</span>`;
   const state = analysisCache[job.id];
