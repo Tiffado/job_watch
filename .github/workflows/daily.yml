@@ -25,10 +25,22 @@ jobs:
 
       - run: pip install requests beautifulsoup4
 
+      # Filtres et mise à jour du feed testés avant de toucher au feed.
+      - name: Tests
+        run: python -m unittest discover -s tests
+
       # L'appli mobile écrit aussi jobs_feed.json. Si elle a commité pendant le
       # run, le push est refusé : on repart alors de la dernière version du
       # dépôt et on relance la mise à jour, au plus 3 fois.
+      # Les clés des agrégateurs viennent des secrets du dépôt ; une clé absente
+      # fait seulement ignorer la source correspondante.
       - name: Update and push feed
+        env:
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          JOOBLE_KEY_FR: ${{ secrets.JOOBLE_KEY_FR }}
+          JOOBLE_KEY_BE: ${{ secrets.JOOBLE_KEY_BE }}
+          CAREERJET_KEY: ${{ secrets.CAREERJET_KEY }}
         run: |
           git config user.name "job-watch-bot"
           git config user.email "job-watch-bot@users.noreply.github.com"

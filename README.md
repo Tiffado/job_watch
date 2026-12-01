@@ -10,9 +10,13 @@
 ## Vue d'ensemble
 
 - **GitHub Actions** exécute `job_watch.py` tous les jours (~8 h, heure de Paris).
-- Le script interroge les sociétés listées dans `companies.json` et retient les offres dont
-  l'intitulé contient « data » ou « données », **hors stages et alternances** (intitulés contenant
-  `intern`, `internship`, `stage`, `stagiaire`, `apprenti`, `apprentice`, `alternance`…).
+- Le script lit les sources de `companies.json` (job boards de sociétés, job boards de
+  télétravail, agrégateurs Adzuna / Jooble / Careerjet) via `sources.py`, puis garde :
+  - les intitulés d'**ingénierie de la donnée** (data engineer, ingénieur data, data platform,
+    architecte data…), hors stages, alternances, direction, analyse et data science ;
+  - les postes dans la **métropole lilloise**, ou en **télétravail complet ouvert depuis la
+    France** (France, Europe, EMEA, monde, Belgique) ;
+  - une seule fois une offre remontée par plusieurs sources.
 - Il met à jour **`jobs_feed.json`** : toutes les offres jamais vues, chacune avec un statut.
 - Une **notification push (ntfy.sh)** est envoyée pour chaque offre nouvellement détectée.
 - Une **web app** (dossier `docs/`), hébergée par **GitHub Pages**, affiche les offres à trier.
@@ -94,30 +98,36 @@ Dans Chrome : menu ⋮ → « Ajouter à l'écran d'accueil ».
 
 Onglet **Actions** → workflow « Job Watch » → **Run workflow**.
 
-## Ajouter une société
+## Ajouter une source
 
-Dans `companies.json`, ajouter une entrée avec son `type` et son `token` ou son `url` :
+Dans `companies.json`, ajouter une entrée avec un `name`, un `type` et ses paramètres :
 
-| `type` | Champ | Exemple d'URL de la page carrières |
+| `type` | Paramètres | Source |
 |---|---|---|
-| `greenhouse` | `token` | `job-boards.greenhouse.io/<token>` |
-| `lever` | `token` | `jobs.lever.co/<token>` |
-| `ashby` | `token` | `jobs.ashbyhq.com/<token>` |
-| `smartrecruiters` | `token` | `jobs.smartrecruiters.com/<token>` |
-| `workable` | `token` | `apply.workable.com/<token>` |
-| `successfactors_rss` | `url` + `cities` | site carrières SAP SuccessFactors (ex. `careers.ovhcloud.com`) : flux RSS « data » par ville, 20 offres max par ville |
-| `teamtailor_html` | `url` | page « jobs » d'un site Teamtailor |
-| `generic` | `url` | n'importe quelle page carrières |
+| `greenhouse`, `lever`, `ashby`, `smartrecruiters`, `workable`, `recruitee` | `token` | job board d'une société (ex. `jobs.lever.co/<token>`) |
+| `teamtailor` | `url` | site carrières Teamtailor (flux `<url>/jobs.rss`) |
+| `successfactors_rss` | `url` + `cities` | site carrières SAP SuccessFactors : flux RSS « data » par ville, 20 offres max par ville |
+| `arbeitnow`, `weworkremotely`, `remotive`, `jobicy` | `categories` ou `geos` selon le site | job boards de télétravail multi-sociétés |
+| `adzuna` | `country` + `queries` | agrégateur ; secrets `ADZUNA_APP_ID`, `ADZUNA_APP_KEY` |
+| `jooble` | `country` + `queries` | agrégateur ; secret `JOOBLE_KEY_FR`, `JOOBLE_KEY_BE`… (une clé par pays) |
+| `careerjet` | `locale` + `queries` | agrégateur ; secret `CAREERJET_KEY` |
+| `generic` | `url` | n'importe quelle page carrières (détection du mot « data ») |
 
-Option `"lille_only": true` : ne garde que les offres situées dans la métropole lilloise ou en
-télétravail (liste `LILLE_AREA` de `job_watch.py`). Utile pour les groupes qui publient des
-centaines d'offres ailleurs (Decathlon, Devoteam, Talan…). Les offres sans lieu sont écartées.
+Options :
+- `"lille_only": true` : métropole lilloise uniquement, sans le télétravail (utilisé pour les ESN,
+  dont l'indication de télétravail est peu fiable) ;
+- `"location": "any"` : aucun filtre de lieu.
+
+Une source dont la clé est absente, ou qui ne répond pas, est ignorée pour ce passage : ses offres
+déjà connues ne sont ni ajoutées ni expirées. Les offres des agrégateurs n'expirent jamais
+automatiquement, leurs résultats variant d'un jour à l'autre.
 
 ## Lancer en local
 
 ```bash
 pip install requests beautifulsoup4
 python job_watch.py            # met à jour jobs_feed.json, notifie si NTFY_TOPIC est défini
+python -m unittest discover -s tests   # tests des filtres, sans réseau
 python job_watch_list.py       # affiche seulement les offres ouvertes, sans rien écrire
 ```
 

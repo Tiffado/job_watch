@@ -46,48 +46,43 @@
   },
   {
     "name": "ManoMano",
-    "type": "teamtailor_html",
-    "url": "https://careers.manomano.jobs/jobs"
+    "type": "teamtailor",
+    "url": "https://careers.manomano.jobs"
   },
   {
     "name": "Shift Technology",
-    "type": "generic",
-    "url": "https://www.shift-technology.com/careers"
+    "type": "greenhouse",
+    "token": "shifttechnology"
   },
   {
     "name": "PayFit",
-    "type": "generic",
-    "url": "https://careers.payfit.com/"
+    "type": "teamtailor",
+    "url": "https://payfit.teamtailor.com"
   },
   {
     "name": "Decathlon Technology",
     "type": "greenhouse",
-    "token": "decathlontechnology",
-    "lille_only": true
+    "token": "decathlontechnology"
   },
   {
     "name": "Kiabi",
     "type": "smartrecruiters",
-    "token": "kiabi",
-    "lille_only": true
+    "token": "kiabi"
   },
   {
     "name": "Boulanger",
     "type": "smartrecruiters",
-    "token": "boulanger",
-    "lille_only": true
+    "token": "boulanger"
   },
   {
     "name": "Lesaffre",
     "type": "smartrecruiters",
-    "token": "lesaffre",
-    "lille_only": true
+    "token": "lesaffre"
   },
   {
     "name": "Exotec",
     "type": "workable",
-    "token": "exotec",
-    "lille_only": true
+    "token": "exotec"
   },
   {
     "name": "Devoteam",
@@ -157,8 +152,7 @@
       "Roubaix",
       "Croix",
       "Lille"
-    ],
-    "lille_only": true
+    ]
   },
   {
     "name": "Worldline",
@@ -167,7 +161,377 @@
     "cities": [
       "Seclin",
       "Lille"
-    ],
-    "lille_only": true
+    ]
+  },
+  {
+    "name": "Alma",
+    "type": "ashby",
+    "token": "alma"
+  },
+  {
+    "name": "AMI Labs",
+    "type": "ashby",
+    "token": "ami"
+  },
+  {
+    "name": "BlaBlaCar",
+    "type": "lever",
+    "token": "blablacar"
+  },
+  {
+    "name": "Doctolib",
+    "type": "ashby",
+    "token": "doctolib"
+  },
+  {
+    "name": "Ecovadis",
+    "type": "smartrecruiters",
+    "token": "ecovadis"
+  },
+  {
+    "name": "Ekimetrics",
+    "type": "lever",
+    "token": "ekimetrics"
+  },
+  {
+    "name": "H Company",
+    "type": "ashby",
+    "token": "hcompany"
+  },
+  {
+    "name": "Ledger",
+    "type": "ashby",
+    "token": "ledger"
+  },
+  {
+    "name": "Malt",
+    "type": "lever",
+    "token": "malt"
+  },
+  {
+    "name": "Quobly",
+    "type": "recruitee",
+    "token": "quobly"
+  },
+  {
+    "name": "Swile",
+    "type": "lever",
+    "token": "swile"
+  },
+  {
+    "name": "Verkor",
+    "type": "lever",
+    "token": "verkor"
+  },
+  {
+    "name": "Voodoo",
+    "type": "ashby",
+    "token": "voodoo"
+  },
+  {
+    "name": "360 learning",
+    "type": "lever",
+    "token": "360learning"
+  },
+  {
+    "name": "Agicap",
+    "type": "lever",
+    "token": "agicap"
+  },
+  {
+    "name": "AKUR8",
+    "type": "ashby",
+    "token": "akur8"
+  },
+  {
+    "name": "Bigblue",
+    "type": "lever",
+    "token": "bigblue"
+  },
+  {
+    "name": "Flowdesk",
+    "type": "greenhouse",
+    "token": "flowdesk"
+  },
+  {
+    "name": "OuiHelp",
+    "type": "greenhouse",
+    "token": "ouihelp"
+  },
+  {
+    "name": "Seyna",
+    "type": "ashby",
+    "token": "seyna"
+  },
+  {
+    "name": "Shippeo",
+    "type": "smartrecruiters",
+    "token": "shippeo"
+  },
+  {
+    "name": "Vestiaire Collective",
+    "type": "lever",
+    "token": "vestiairecollective"
+  },
+  {
+    "name": "Yespark",
+    "type": "smartrecruiters",
+    "token": "yespark"
+  },
+  {
+    "name": "Yubo",
+    "type": "ashby",
+    "token": "yubo"
+  },
+  {
+    "name": "Ankorstore",
+    "type": "ashby",
+    "token": "ankorstore"
+  },
+  {
+    "name": "Dataiku",
+    "type": "greenhouse",
+    "token": "dataiku"
+  },
+  {
+    "name": "Algolia",
+    "type": "greenhouse",
+    "token": "algolia"
+  },
+  {
+    "name": "Brevo",
+    "type": "lever",
+    "token": "brevo"
+  },
+  {
+    "name": "Lemlist",
+    "type": "ashby",
+    "token": "lemlist"
+  },
+  {
+    "name": "Ogury",
+    "type": "ashby",
+    "token": "ogury"
+  },
+  {
+    "name": "Aqemia",
+    "type": "teamtailor",
+    "url": "https://aqemia.teamtailor.com"
+  },
+  {
+    "name": "Descartes Underwriting",
+    "type": "teamtailor",
+    "url": "https://descartesunderwriting.teamtailor.com"
+  },
+  {
+    "name": "Foodles",
+    "type": "teamtailor",
+    "url": "https://foodles.teamtailor.com"
+  },
+  {
+    "name": "Hublo",
+    "type": "teamtailor",
+    "url": "https://hublo.teamtailor.com"
+  },
+  {
+    "name": "Legalplace",
+    "type": "teamtailor",
+    "url": "https://legalplace.teamtailor.com"
+  },
+  {
+    "name": "Pasqal",
+    "type": "teamtailor",
+    "url": "https://pasqal.teamtailor.com"
+  },
+  {
+    "name": "Tissium",
+    "type": "teamtailor",
+    "url": "https://tissium.teamtailor.com"
+  },
+  {
+    "name": "Akeneo",
+    "type": "teamtailor",
+    "url": "https://akeneo.teamtailor.com"
+  },
+  {
+    "name": "Deepki",
+    "type": "teamtailor",
+    "url": "https://deepki.teamtailor.com"
+  },
+  {
+    "name": "Exotrail",
+    "type": "teamtailor",
+    "url": "https://exotrail.teamtailor.com"
+  },
+  {
+    "name": "GitGuardian",
+    "type": "teamtailor",
+    "url": "https://gitguardian.teamtailor.com"
+  },
+  {
+    "name": "Homa",
+    "type": "teamtailor",
+    "url": "https://homa.teamtailor.com"
+  },
+  {
+    "name": "HomeExchange",
+    "type": "teamtailor",
+    "url": "https://homeexchange.teamtailor.com"
+  },
+  {
+    "name": "MyUnisoft",
+    "type": "teamtailor",
+    "url": "https://myunisoft.teamtailor.com"
+  },
+  {
+    "name": "Ornikar",
+    "type": "teamtailor",
+    "url": "https://ornikar.teamtailor.com"
+  },
+  {
+    "name": "Stoïk",
+    "type": "teamtailor",
+    "url": "https://stoik.teamtailor.com"
+  },
+  {
+    "name": "Botify",
+    "type": "teamtailor",
+    "url": "https://botify.teamtailor.com"
+  },
+  {
+    "name": "Indy",
+    "type": "teamtailor",
+    "url": "https://indy.teamtailor.com"
+  },
+  {
+    "name": "Yousign",
+    "type": "teamtailor",
+    "url": "https://yousign.teamtailor.com"
+  },
+  {
+    "name": "Jobgether",
+    "type": "lever",
+    "token": "jobgether"
+  },
+  {
+    "name": "Arbeitnow",
+    "type": "arbeitnow"
+  },
+  {
+    "name": "We Work Remotely",
+    "type": "weworkremotely",
+    "categories": [
+      "remote-programming-jobs",
+      "remote-back-end-programming-jobs",
+      "remote-devops-sysadmin-jobs"
+    ]
+  },
+  {
+    "name": "Remotive",
+    "type": "remotive",
+    "categories": [
+      "data",
+      "software-dev"
+    ]
+  },
+  {
+    "name": "Jobicy",
+    "type": "jobicy",
+    "geos": [
+      "europe",
+      "emea",
+      "france"
+    ]
+  },
+  {
+    "name": "Adzuna France",
+    "type": "adzuna",
+    "country": "fr",
+    "queries": [
+      {
+        "what": "data engineer",
+        "where": "Lille",
+        "distance": 30
+      },
+      {
+        "what": "data engineer télétravail"
+      },
+      {
+        "what": "data engineer full remote"
+      },
+      {
+        "what": "analytics engineer télétravail"
+      }
+    ]
+  },
+  {
+    "name": "Adzuna Belgique",
+    "type": "adzuna",
+    "country": "be",
+    "queries": [
+      {
+        "what": "data engineer remote"
+      },
+      {
+        "what": "data engineer télétravail"
+      }
+    ]
+  },
+  {
+    "name": "Jooble France",
+    "type": "jooble",
+    "country": "fr",
+    "queries": [
+      {
+        "keywords": "data engineer",
+        "location": "Lille",
+        "radius": "40"
+      },
+      {
+        "keywords": "data engineer télétravail",
+        "location": "France"
+      },
+      {
+        "keywords": "data engineer full remote",
+        "location": "France"
+      }
+    ]
+  },
+  {
+    "name": "Jooble Belgique",
+    "type": "jooble",
+    "country": "be",
+    "queries": [
+      {
+        "keywords": "data engineer remote",
+        "location": "Belgique"
+      }
+    ]
+  },
+  {
+    "name": "Careerjet France",
+    "type": "careerjet",
+    "locale": "fr_FR",
+    "queries": [
+      {
+        "keywords": "data engineer",
+        "location": "Lille"
+      },
+      {
+        "keywords": "data engineer télétravail",
+        "location": "France"
+      }
+    ]
+  },
+  {
+    "name": "Careerjet Belgique",
+    "type": "careerjet",
+    "locale": "fr_BE",
+    "queries": [
+      {
+        "keywords": "data engineer remote",
+        "location": "Belgique"
+      }
+    ]
   }
 ]

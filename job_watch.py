@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """
-Veille quotidienne des offres "data" chez une liste de sociétés,
-définie dans companies.json (à côté de ce script).
+Veille quotidienne des offres de data engineer, à partir des sources
+définies dans companies.json (à côté de ce script) et lues par sources.py :
+job boards de sociétés, job boards de télétravail, agrégateurs.
 
-- Interroge l'API publique de chaque société (Greenhouse / Lever / Ashby /
-  SmartRecruiters / Workable /
-  Teamtailor) ou une page générique en repli.
-- Filtre les intitulés de poste contenant un mot-clé data, hors stages et
-  alternances.
+- Garde les intitulés d'ingénierie de la donnée (hors stages, alternances,
+  direction, analyse, data science…).
+- Garde les postes situés dans la métropole lilloise, ou en télétravail
+  complet ouvert depuis la France ("lille_only" : métropole seulement).
+- Dédoublonne une même offre remontée par plusieurs sources.
 - Maintient jobs_feed.json : la liste de toutes les offres jamais vues,
   chacune avec un statut :
     - "new"     : détectée, pas encore triée
@@ -38,12 +39,13 @@ import json
 import os
 import re
 import sys
+import unicodedata
 from datetime import date
 from pathlib import Path
-from xml.etree import ElementTree
 
 import requests
-from bs4 import BeautifulSoup
+
+from sources import SEARCH_TYPES, fetch_source
 
 HERE = Path(__file__).parent
 COMPANIES_FILE = HERE / "companies.json"
@@ -55,7 +57,22 @@ KEYWORDS = ["data", "données"]
 
 # Intitulé "data" : mot qui commence par data (data, dataops, database…) ou
 # "données", mais pas les postes de datacenter / datacentre.
-DATA_PATTERN = re.compile(r"\bdata(?!cent)|données", re.IGNORECASE)
+DATA_PATTERN = re.compile(r"\bdata(?!\s*-?\s*cent(er|re))|données", re.IGNORECASE)
+
+# Métier visé : ingénierie de la donnée. Un intitulé data doit aussi contenir
+# un de ces mots…
+ENGINEERING_ROLE = re.compile(
+    r"engineer|ing[ée]nieur|engineering|architect|d[ée]velopp|developer|\bdev\b|dataops|devops"
+    r"|platform|plateforme|pipeline|\betl\b|big data|consultant|expert",
+    re.IGNORECASE,
+)
+# … et aucun de ceux-ci (direction, commerce, autres métiers de la donnée).
+OTHER_ROLE = re.compile(
+    r"\b(director|directeur|directrice|vp|vice president|head of|chief|account executive|sales"
+    r"|commercial|recruiter|scientist|analyst|analyste|product owner|product manager"
+    r"|project manager|chef de projet|gouvernance|governance|steward|qa|marketing)\b",
+    re.IGNORECASE,
+)
 
 # Contrats étudiants : exclus même si l'intitulé contient un mot-clé data.
 # Mots entiers uniquement, pour ne pas écarter "International" ou "Internal".
@@ -67,190 +84,86 @@ EXCLUDED_PATTERN = re.compile(
 
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")
 
-BROWSER_HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-        "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-    ),
-    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-    "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.8",
-}
-
-
-# ---------------------------------------------------------------------------
-# RÉCUPÉRATION DES OFFRES PAR PLATEFORME
-# ---------------------------------------------------------------------------
-
-def fetch_greenhouse(token: str):
-    url = f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs"
-    resp = requests.get(url, timeout=20)
-    resp.raise_for_status()
-    data = resp.json()
-    return [
-        {"title": j["title"], "url": j["absolute_url"], "location": j.get("location", {}).get("name", "")}
-        for j in data.get("jobs", [])
-    ]
-
-
-def fetch_lever(token: str):
-    url = f"https://api.lever.co/v0/postings/{token}?mode=json"
-    resp = requests.get(url, timeout=20)
-    resp.raise_for_status()
-    data = resp.json()
-    return [
-        {"title": j["text"], "url": j["hostedUrl"], "location": j.get("categories", {}).get("location", "")}
-        for j in data
-    ]
-
-
-def fetch_ashby(token: str):
-    url = f"https://api.ashbyhq.com/posting-api/job-board/{token}"
-    resp = requests.get(url, timeout=20)
-    resp.raise_for_status()
-    data = resp.json()
-    return [
-        {"title": j["title"], "url": j.get("jobUrl", j.get("applyUrl", "")), "location": j.get("location", "")}
-        for j in data.get("jobs", [])
-    ]
-
-
-def fetch_smartrecruiters(token: str):
-    """API publique SmartRecruiters, paginée par 100 offres."""
-    jobs = []
-    offset = 0
-    while True:
-        url = f"https://api.smartrecruiters.com/v1/companies/{token}/postings?limit=100&offset={offset}"
-        resp = requests.get(url, timeout=20)
-        resp.raise_for_status()
-        data = resp.json()
-        for p in data.get("content", []):
-            jobs.append({
-                "title": p["name"],
-                "url": f"https://jobs.smartrecruiters.com/{token}/{p['id']}",
-                "location": p.get("location", {}).get("fullLocation", ""),
-            })
-        offset += 100
-        if offset >= data.get("totalFound", 0):
-            return jobs
-
-
-def fetch_workable(token: str):
-    """API publique du widget Workable."""
-    url = f"https://apply.workable.com/api/v1/widget/accounts/{token}"
-    resp = requests.get(url, timeout=20)
-    resp.raise_for_status()
-    data = resp.json()
-    return [
-        {"title": j["title"], "url": j["url"], "location": f"{j.get('city', '')}, {j.get('country', '')}"}
-        for j in data.get("jobs", [])
-    ]
-
-
-def fetch_successfactors_rss(base_url: str, cities: list):
-    """Sites carrières SAP SuccessFactors : flux RSS de recherche, une requête par ville.
-
-    Le flux renvoie au plus 20 offres par requête (les plus récentes) ; filtrer sur
-    "data" et sur une ville garde chaque requête sous cette limite. L'intitulé
-    du flux contient le lieu entre parenthèses : "Data Engineer (ROUBAIX, FR, 59100)".
-    """
-    jobs = {}
-    for city in cities:
-        url = f"{base_url}/services/rss/job/?locale=fr_FR&keywords=(data) AND ({city})"
-        resp = requests.get(url, timeout=20, headers=BROWSER_HEADERS)
-        resp.raise_for_status()
-        for item in ElementTree.fromstring(resp.content).iter("item"):
-            raw_title = item.findtext("title", "")
-            title, _, location = raw_title.rpartition(" (")
-            link = item.findtext("link", "").split("?")[0]  # sans les paramètres de suivi
-            jobs[link] = {"title": title or raw_title, "url": link, "location": location.rstrip(")")}
-    return list(jobs.values())
-
-
-def fetch_teamtailor_html(url: str):
-    resp = requests.get(url, timeout=20, headers=BROWSER_HEADERS)
-    resp.raise_for_status()
-    soup = BeautifulSoup(resp.text, "html.parser")
-    jobs = []
-    seen = set()
-    for a in soup.find_all("a", href=True):
-        href = a["href"]
-        if re.search(r"/jobs/\d+-", href):
-            title = a.get_text(strip=True)
-            if title and href not in seen:
-                full_url = href if href.startswith("http") else f"https://careers.manomano.jobs{href}"
-                jobs.append({"title": title, "url": full_url})
-                seen.add(href)
-    return jobs
-
-
-def fetch_generic(url: str):
-    """Repli générique : signale juste la présence du mot-clé sur la page,
-    sans lien précis vers l'offre."""
-    resp = requests.get(url, timeout=20, headers=BROWSER_HEADERS)
-    resp.raise_for_status()
-    html = resp.text.lower()
-    if any(k in html for k in KEYWORDS):
-        return [{"title": "mot-clé data détecté sur la page (à vérifier manuellement)", "url": url}]
-    return []
-
-
-def fetch_jobs(company: dict):
-    """Renvoie la liste des offres, ou None si la récupération a échoué.
-
-    None et [] ne veulent pas dire la même chose : [] signifie "aucune offre en
-    ligne" (les offres "new" de la société peuvent expirer), None signifie "on ne
-    sait pas" (on ne touche à rien pour cette société).
-    """
-    try:
-        if company["type"] == "greenhouse":
-            return fetch_greenhouse(company["token"])
-        if company["type"] == "lever":
-            return fetch_lever(company["token"])
-        if company["type"] == "ashby":
-            return fetch_ashby(company["token"])
-        if company["type"] == "smartrecruiters":
-            return fetch_smartrecruiters(company["token"])
-        if company["type"] == "workable":
-            return fetch_workable(company["token"])
-        if company["type"] == "successfactors_rss":
-            return fetch_successfactors_rss(company["url"], company["cities"])
-        if company["type"] == "teamtailor_html":
-            return fetch_teamtailor_html(company["url"])
-        return fetch_generic(company["url"])
-    except Exception as e:
-        print(f"[WARN] Échec récupération pour {company['name']}: {e}", file=sys.stderr)
-        return None
-
-
 def matches_keywords(title: str) -> bool:
-    if EXCLUDED_PATTERN.search(title):
+    """Intitulé d'un poste d'ingénierie de la donnée, hors contrats étudiants."""
+    if EXCLUDED_PATTERN.search(title) or OTHER_ROLE.search(title):
         return False
-    return bool(DATA_PATTERN.search(title))
+    return bool(DATA_PATTERN.search(title) and ENGINEERING_ROLE.search(title))
 
 
-# Communes de la métropole lilloise, et télétravail, pour les sociétés marquées
-# "lille_only" dans companies.json (groupes avec de nombreux sites ailleurs).
+# Communes de la métropole lilloise.
 LILLE_AREA = [
     "lille", "villeneuve-d'ascq", "villeneuve d'ascq", "lesquin", "hem", "marcq", "croix",
     "roubaix", "tourcoing", "lezennes", "ronchin", "wasquehal", "lambersart", "seclin",
-    "remote", "télétravail", "teletravail",
 ]
 
+# Télétravail complet, quand la plateforme ne le dit pas dans un champ dédié.
+FULL_REMOTE_TEXT = re.compile(
+    r"full[ -]?remote|fully remote|100 ?% ?(remote|t[ée]l[ée]travail)|remote[ -]first"
+    r"|t[ée]l[ée]travail (complet|total|int[ée]gral)|\bremote\b",
+    re.IGNORECASE,
+)
+HYBRID_TEXT = re.compile(r"hybrid|hybride", re.IGNORECASE)
+# Télétravail réservé à des régions hors Europe : fuseaux horaires incompatibles.
+NON_EUROPE = re.compile(
+    r"\b(us|usa|u\.s\.|united states|canada|north america|americas?|latam|latin america"
+    r"|apac|asia|india|australia|new zealand|brazil|mexico|philippines)\b",
+    re.IGNORECASE,
+)
+# Zone d'un télétravail ouvert depuis la France. Un autre pays seul ("Germany",
+# "UK") signifie en général "résider dans ce pays" : il n'est pas retenu.
+# La Belgique, voisine, est acceptée.
+EUROPE_OK = re.compile(
+    r"france|europe|\beu\b|emea|\bcet\b|worldwide|anywhere|global|international"
+    r"|belgi|brussels|bruxelles|paris|lille|lyon|bordeaux|nantes|toulouse|marseille|montpellier|rennes",
+    re.IGNORECASE,
+)
+FRANCE = re.compile(r"france|paris|lille|lyon|bordeaux|nantes|toulouse|marseille|montpellier|rennes", re.IGNORECASE)
 
-def in_lille_area(location: str) -> bool:
-    words = re.findall(r"[\w'-]+", location.lower())
-    text = " ".join(words)
-    return any(re.search(rf"\b{re.escape(place)}\b", text) for place in LILLE_AREA)
+
+def in_lille_area(text: str) -> bool:
+    words = " ".join(re.findall(r"[\w'-]+", text.lower()))
+    return any(re.search(rf"\b{re.escape(place)}\b", words) for place in LILLE_AREA)
 
 
-def is_relevant(job: dict, company: dict) -> bool:
+def is_full_remote_from_france(job: dict) -> bool:
+    """Télétravail complet, ouvert depuis la France ou l'Europe."""
+    location = job.get("location", "") or ""
+    if job.get("remote") is False:
+        return False
+    if job.get("remote") is None:
+        text = f"{job['title']} {location} {job.get('snippet', '')}"
+        if not FULL_REMOTE_TEXT.search(text) or HYBRID_TEXT.search(text):
+            return False
+    # La zone ouverte doit être explicitement compatible (France, Europe, monde…) ;
+    # "Remote (Atlanta)" ou "USA Only" sont écartés.
+    zone = f"{location} {job['title']}"
+    return bool(EUROPE_OK.search(zone)) and not (NON_EUROPE.search(zone) and not EUROPE_OK.search(location))
+
+
+def is_relevant(job: dict, source: dict) -> bool:
+    """Intitulé data, et poste dans la métropole lilloise ou en télétravail complet.
+
+    Dans companies.json : "lille_only": true garde seulement la métropole lilloise
+    (ESN, dont le drapeau "remote" est peu fiable) ; "location": "any" désactive
+    le filtre de lieu.
+    """
     if not matches_keywords(job["title"]):
         return False
-    if company.get("lille_only"):
-        # Certains job boards laissent le lieu vide et le mettent dans l'intitulé
-        # ("Lead Data Engineer Lille") : on regarde les deux.
-        return in_lille_area(f"{job.get('location', '')} {job['title']}")
-    return True
+    if source.get("location") == "any":
+        return True
+    # Certains job boards mettent le lieu dans l'intitulé ("Lead Data Engineer Lille").
+    in_lille = in_lille_area(f"{job.get('location', '')} {job['title']}")
+    if source.get("lille_only"):
+        return in_lille
+    return in_lille or is_full_remote_from_france(job)
+
+
+def dedup_key(company: str, title: str) -> str:
+    """Société + intitulé normalisés, pour reconnaître une offre vue par plusieurs sources."""
+    text = unicodedata.normalize("NFKD", f"{company} {title}").encode("ascii", "ignore").decode().lower()
+    text = re.sub(r"\((h|f|m|w|x|n)[/ ]?(h|f|m|w|x|n)?[/ ]?(h|f|m|w|x|n|d)?\)", " ", text)
+    return " ".join(re.findall(r"[a-z0-9]+", text))
 
 
 # ---------------------------------------------------------------------------
@@ -298,46 +211,69 @@ def send_ntfy(new_entries):
 # MAIN
 # ---------------------------------------------------------------------------
 
-def update_feed(feed, companies, fetch=fetch_jobs, today=None):
+def fetch_jobs(source: dict):
+    return fetch_source(source, KEYWORDS)
+
+
+def update_feed(feed, sources, fetch=fetch_jobs, today=None):
     """Met à jour le feed à partir des offres en ligne.
 
     Renvoie (feed mis à jour, offres nouvellement détectées).
     """
     feed_by_id = {entry["id"]: entry for entry in feed}
+    known_keys = {dedup_key(e["company"], e["title"]) for e in feed}
     today = today or date.today().isoformat()
     new_entries = []
 
-    for company in companies:
-        name = company["name"]
-        jobs = fetch(company)
+    for source in sources:
+        name = source["name"]
+        jobs = fetch(source)
         if jobs is None:
-            # Récupération en échec : on ne sait pas ce qui est en ligne,
-            # donc on n'ajoute ni n'expire rien pour cette société.
+            # Récupération en échec ou clé absente : on ne sait pas ce qui est
+            # en ligne, donc on n'ajoute ni n'expire rien pour cette source.
             continue
-        matching = [j for j in jobs if is_relevant(j, company)]
-        current_ids = {j["url"] for j in matching}  # l'URL sert d'identifiant unique
+        matching = [j for j in jobs if is_relevant(j, source)]
+        current_ids = {j.get("id", j["url"]) for j in matching}
+        # Une offre publiée une fois par pays (Jobgether…) : la version France
+        # passe en premier, c'est elle que le dédoublonnage gardera.
+        matching.sort(key=lambda j: 0 if FRANCE.search(j.get("location", "") or "") else 1)
 
         # Ajoute les offres jamais vues ; remet à trier une offre expirée qui
         # est de nouveau en ligne (sans renotifier : elle l'a déjà été).
         for j in matching:
-            existing = feed_by_id.get(j["url"])
-            if existing and existing["status"] == "expired":
-                existing["status"] = "new"
-            elif not existing:
-                entry = {
-                    "id": j["url"],
-                    "company": name,
-                    "title": j["title"],
-                    "url": j["url"],
-                    "first_seen": today,
-                    "status": "new",
-                }
-                feed_by_id[j["url"]] = entry
-                new_entries.append(entry)
+            job_id = j.get("id", j["url"])
+            company = j.get("company") or name
+            existing = feed_by_id.get(job_id)
+            if existing:
+                if existing["status"] == "expired":
+                    existing["status"] = "new"
+                continue
+            key = dedup_key(company, j["title"])
+            if key in known_keys:
+                continue  # même offre déjà remontée par une autre source
+            entry = {
+                "id": job_id,
+                "company": company,
+                "title": j["title"],
+                "url": j["url"],
+                "first_seen": today,
+                "status": "new",
+            }
+            if company != name:
+                entry["source"] = name  # agrégateur ou job board multi-sociétés
+            if j.get("snippet"):
+                entry["snippet"] = j["snippet"]
+            feed_by_id[job_id] = entry
+            known_keys.add(key)
+            new_entries.append(entry)
 
-        # Marque comme "expired" les offres "new" qui ne sont plus en ligne
+        # Marque comme "expired" les offres "new" qui ne sont plus en ligne.
+        # Pas pour les agrégateurs : leurs résultats varient d'un jour à l'autre.
+        if source["type"] in SEARCH_TYPES:
+            continue
         for entry in feed_by_id.values():
-            if entry["company"] == name and entry["status"] == "new" and entry["id"] not in current_ids:
+            from_source = entry.get("source", entry["company"]) == name
+            if from_source and entry["status"] == "new" and entry["id"] not in current_ids:
                 entry["status"] = "expired"
 
     return list(feed_by_id.values()), new_entries
