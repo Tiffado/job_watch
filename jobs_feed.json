@@ -858,5 +858,604 @@
     "status": "new",
     "source": "Jobicy",
     "snippet": "Bloomreach is building the world’s premier agentic platform for personalization.We’re revolutionizing how businesses connect with their customers, building and deploying AI agents to personalize the entire customer journey. We're taking autonomous search mainstream, making product discovery more intuitive and conversational for customers, and more profitable for businesses. We’re making conversati"
+  },
+  {
+    "id": "jooble-fr-823354990574108908",
+    "company": "skiils",
+    "title": "Data Engineer Databricks / AWS / Spark (H/F) - Paris/Lille",
+    "url": "https://fr.jooble.org/desc/823354990574108908?ckey=data+engineer+full+remote&rgn=0&pos=9&groupId=1139180102&elckey=3128172759294413926&p=1&aq=6413648386820488899&cid=1206&jobAge=713&brelb=15&bscr=356.01706&scr=356.01706",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Tu es passionné(e) par la Data Engineering et tu souhaites contribuer à des projets ayant un impact concret sur des infrastructures critiques ? Tu aimes..."
+  },
+  {
+    "id": "jooble-fr--8418208233793275000",
+    "company": "INSITOO FREELANCES",
+    "title": "Data Engineer / Snowflake & Datamarts (H/F) - Mission freelance à Lille",
+    "url": "https://fr.jooble.org/away/-8418208233793275000?p=1&pos=3&rgn=0&cid=1206&ckey=data+engineer+full+remote&jobAge=115&brelb=15&scr=371.0111&bscr=371.0111&aq=6413648386820488899&crId=FR_8718110497139221734FR_0&elckey=3128172759294413926",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Nous recherchons activement un(e) Data Engineer Snowflake freelance pour accompagner un acteur reconnu du secteur financier, dans la structuration..."
+  },
+  {
+    "id": "jooble-fr--1093925577843936436",
+    "company": "Scalian SAS",
+    "title": "Data Engineer (H/F) - Lille",
+    "url": "https://fr.jooble.org/desc/-1093925577843936436?ckey=data+engineer&rgn=32228&pos=4&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=7&brelb=95&bscr=81.297806&scr=81.297806",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...****@*****.***) Description du poste Offre d'emploi : Data Engineer (H/F) Lieu : Lille Télétravail : 2 à 3 jours de télétravail..."
+  },
+  {
+    "id": "jooble-fr-2647854491453188445",
+    "company": "CITECH",
+    "title": "Data Engineer Big Data - Expertise Vertica (H/F)",
+    "url": "https://fr.jooble.org/desc/2647854491453188445?ckey=data+engineer&rgn=32228&pos=5&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=7&brelb=95&bscr=81.297806&scr=81.297806",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...intervenir sur des plateformes Big Data à grande échelle et contribuer à... ...Nous recherchons en effet un(e) Data Engineer Big Data - Expertise Vertica (H/F)..."
+  },
+  {
+    "id": "jooble-fr-3522885062117549849",
+    "company": "Jooble France",
+    "title": "Data Engineer DBT F/H",
+    "url": "https://fr.jooble.org/desc/3522885062117549849?ckey=data+engineer&rgn=32228&pos=7&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=2009&brelb=100&bscr=80.86015&scr=80.86015",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "snippet": "Data Engineer DBT F/H Description de poste Big Data, Data Science, Data analyse, Data architecture,IA ... Ça n’a pas de secret pour vous? Que..."
+  },
+  {
+    "id": "jooble-fr--6323845069552150109",
+    "company": "HN Services",
+    "title": "Data Engineer GCP / Python",
+    "url": "https://fr.jooble.org/desc/-6323845069552150109?ckey=data+engineer&rgn=32228&pos=8&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=279&brelb=100&bscr=80.86015&scr=80.86015",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "Projet : Nous recherchons un(e) Data Engineer pour accompagner les équipes marketing dans la collecte, la transformation et la mise à disposition de..."
+  },
+  {
+    "id": "jooble-fr-7334021256138282356",
+    "company": "Seenovate",
+    "title": "Data Engineer Snowflake dbt confirmé",
+    "url": "https://fr.jooble.org/desc/7334021256138282356?ckey=data+engineer&rgn=32228&pos=9&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=281&brelb=100&bscr=80.86015&scr=80.86015",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...l'évolution de leurs plateformes Data afin de transformer leurs données... ...cadre, nous recherchons un(e) Data Engineer Snowflake / dbt capable d'allier expertise..."
+  },
+  {
+    "id": "jooble-fr--4140009759135034395",
+    "company": "Amaris Consulting",
+    "title": "Data Engineer Cloud F/H/X",
+    "url": "https://fr.jooble.org/desc/-4140009759135034395?ckey=data+engineer&rgn=32228&pos=14&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=7&brelb=95&bscr=80.54993&scr=80.54993",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Job description Nous recherchons un• e Data Engineer Cloud pour accompagner la conception, le développement et l'optimisation de solutions cloud-native..."
+  },
+  {
+    "id": "jooble-fr--3547665547305914048",
+    "company": "HN Services",
+    "title": "Data Engineer Snowflake/AWS/Python Expérimenté (H/F)",
+    "url": "https://fr.jooble.org/desc/-3547665547305914048?ckey=data+engineer&rgn=32228&pos=15&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=639&brelb=100&bscr=80.54993&scr=80.54993",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...mécanismes de reprise des flux - Concevoir et documenter des patterns Data réutilisables - Participer aux évolutions de l'architecture Data et aux..."
+  },
+  {
+    "id": "jooble-fr--6754668258667610906",
+    "company": "Valiuz",
+    "title": "Data engineer F/H",
+    "url": "https://fr.jooble.org/desc/-6754668258667610906?ckey=data+engineer&rgn=32228&pos=18&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=352&brelb=100&bscr=80.31344&scr=80.31344",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "... Data engineer F/H Lille CDI Septembre 2026 VALIUZ : QUI SOMMES-NOUS ? Valiuz a pour mission d’accélérer la transformation des retailers..."
+  },
+  {
+    "id": "jooble-fr--7839914348290828969",
+    "company": "AMILTONE",
+    "title": "Data engineer (H/F)",
+    "url": "https://fr.jooble.org/desc/-7839914348290828969?ckey=data+engineer&rgn=32228&pos=20&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=17&brelb=110&bscr=80.31344&scr=80.31344",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...résolvant des problématiques business concrètes via les technologies liées à la Data A ce titre, vos missions seront les suivantes : - Concevoir et..."
+  },
+  {
+    "id": "jooble-fr-5980858176485729200",
+    "company": "Capgemini",
+    "title": "Data Engineer Snowflake",
+    "url": "https://fr.jooble.org/desc/5980858176485729200?ckey=data+engineer&rgn=32228&pos=22&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=7&brelb=95&bscr=80.31344&scr=80.31344",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...que Consultant/Consultante Snowflake , au sein de la practice Insights & Data, vous serez amené à intervenir sur les sujets suivants : Mener les..."
+  },
+  {
+    "id": "jooble-fr--3050919517812218459",
+    "company": "HN Services",
+    "title": "Data Engineer Snowflake/DBT/Talend Expérimenté (H/F)",
+    "url": "https://fr.jooble.org/desc/-3050919517812218459?ckey=data+engineer&rgn=32228&pos=23&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=637&brelb=100&bscr=80.22283&scr=80.22283",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...modernisation de son système d'information décisionnel et de son écosystème Data. Ce programme repose notamment sur l'évolution de sa plateforme Big..."
+  },
+  {
+    "id": "jooble-fr--9065754459449874799",
+    "company": "Sii Group",
+    "title": "Data Engineer (F/H)",
+    "url": "https://fr.jooble.org/desc/-9065754459449874799?ckey=data+engineer&rgn=32228&pos=25&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=7&brelb=95&bscr=80.22283&scr=80.22283",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...MISSION Data Engineer (H/F) - Lille Vous êtes un(e) Data Engineer chevronné(e), passionné(e) capable de participer à des projets techniques d'intégration..."
+  },
+  {
+    "id": "jooble-fr--6895385692345317024",
+    "company": "ADVENS",
+    "title": "Data Engineer (F/H)",
+    "url": "https://fr.jooble.org/desc/-6895385692345317024?ckey=data+engineer&rgn=32228&pos=26&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=7&brelb=95&bscr=80.22283&scr=80.22283",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...priorités. Description du poste Chez Advens, nous recherchons un(e) Data Engineer senior qui pense produit. Une donnée n'a de valeur que si elle..."
+  },
+  {
+    "id": "jooble-fr--4565161899140005649",
+    "company": "Groupe LR Technologies",
+    "title": "Data Engineer GCP H/F",
+    "url": "https://fr.jooble.org/desc/-4565161899140005649?ckey=data+engineer&rgn=32228&pos=27&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=7&brelb=95&bscr=80.22283&scr=80.22283",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...la mise en place de plateformes Data modernes permettant d'accompagner... ...expérience significative en Data Engineering. Vous maîtrisez SQL, Python ainsi..."
+  },
+  {
+    "id": "jooble-fr-4114154520739126484",
+    "company": "Groupe SII",
+    "title": "Data Engineer (F/H)",
+    "url": "https://fr.jooble.org/desc/4114154520739126484?ckey=data+engineer&rgn=32228&pos=29&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=617&brelb=110&bscr=80.19278&scr=80.19278",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...mission Devenez le prochain collaborateur d'SII Nord en tant que : Data Engineer (H/F) Intégré chez l'un de nos clients, vous intervenez en tant..."
+  },
+  {
+    "id": "jooble-fr--6263677627149107677",
+    "company": "Sii Group",
+    "title": "Data Engineer (H/F) - Lille",
+    "url": "https://fr.jooble.org/desc/-6263677627149107677?ckey=data+engineer&rgn=32228&pos=31&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=7&brelb=95&bscr=80.19278&scr=80.19278",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...identifier les opportunités business à fort impact et définir la stratégie Data Science Concevoir et maintenir des pipelines ETL/ELT robustes et..."
+  },
+  {
+    "id": "jooble-fr--5267726151895162697",
+    "company": "Méritis",
+    "title": "Data Engineer Databricks (H/F)",
+    "url": "https://fr.jooble.org/desc/-5267726151895162697?ckey=data+engineer&rgn=32228&pos=32&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=7&brelb=95&bscr=80.19278&scr=80.19278",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...travers de nombreux domaines d'expertises : Software Engineering, Finance, Pilotage de projets, Devops, Data, Cloud, Cybersécurité ou encore Agilité...."
+  },
+  {
+    "id": "jooble-fr--4350104467785391228",
+    "company": "CELAD-Lille",
+    "title": "Data Engineer (F/H)",
+    "url": "https://fr.jooble.org/desc/-4350104467785391228?ckey=data+engineer+t%c3%a9l%c3%a9travail&rgn=0&pos=23&groupId=1139180102&elckey=644025508002876945&p=1&aq=8175717786793568185&cid=1206&jobAge=157&brelb=100&bscr=157.9387&scr=157.9387",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...AVANT DE POSTULER ⬇ 2 jours de télétravail / semaine - Lille (59) -... ...minimum Nous recherchons un Data Engineer capable d'intervenir aussi bien..."
+  },
+  {
+    "id": "jooble-fr--4522154824084854389",
+    "company": "Open Sas",
+    "title": "Data Engineer Expérimenté H/F",
+    "url": "https://fr.jooble.org/desc/-4522154824084854389?ckey=data+engineer&rgn=32228&pos=35&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=7&brelb=95&bscr=79.68643&scr=79.68643",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...'expertise Cloud, le DevOps et la Data. .. Venez renforcer nos équipes... ...croissance, nous recherchons un(e) Data Engineer Confirmé(e) pour un beau projet..."
+  },
+  {
+    "id": "jooble-fr-1877868410597854499",
+    "company": "WINSIDE TECHNOLOGY",
+    "title": "Data Engineer (H/F)",
+    "url": "https://fr.jooble.org/desc/1877868410597854499?ckey=data+engineer&rgn=32228&pos=38&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=377&brelb=100&bscr=79.68643&scr=79.68643",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Mettre en place des architectures data (data lake, data warehouse, data... ...continue des outils et pratiques data engineering Ce que tu trouveras chez..."
+  },
+  {
+    "id": "jooble-fr-3903373756371247949",
+    "company": "CELAD",
+    "title": "Data Engineer (F/H)",
+    "url": "https://fr.jooble.org/desc/3903373756371247949?ckey=data+engineer&rgn=32228&pos=39&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=7&brelb=95&bscr=79.68643&scr=79.68643",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...semaine - Lille (59) - Expérience de 5 ans minimum Nous recherchons un Data Engineer capable d'intervenir aussi bien sur les aspects techniques que..."
+  },
+  {
+    "id": "jooble-fr--6617867150971041173",
+    "company": "Avisia",
+    "title": "Data Engineer H/F Confirmé(e) - Lille",
+    "url": "https://fr.jooble.org/desc/-6617867150971041173?ckey=data+engineer&rgn=32228&pos=42&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=7&brelb=95&bscr=79.6136&scr=79.6136",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...nos clients sur des missions 100% data qui allient des dimensions techniques... .... En tant que Data Engineer, vous êtes l'architecte qui rend la..."
+  },
+  {
+    "id": "jooble-fr-6581071658307129538",
+    "company": "Zenika",
+    "title": "Consultant Data Engineer F/H/X - Lille",
+    "url": "https://fr.jooble.org/desc/6581071658307129538?ckey=data+engineer&rgn=32228&pos=45&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=7&brelb=95&bscr=58.54006&scr=58.54006",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...selon le principe \"You build it, you run it\". Bâtir les architectures Data de demain : Faire évoluer le patrimoine applicatif vers des solutions..."
+  },
+  {
+    "id": "jooble-fr--6603073228847121619",
+    "company": "Groupe SII",
+    "title": "Lead data engineer (F/H)",
+    "url": "https://fr.jooble.org/desc/-6603073228847121619?ckey=data+engineer&rgn=32228&pos=46&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=617&brelb=110&bscr=57.86744&scr=57.86744",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Description de la mission SII Lille recherche un(e) : Lead data engineer (H/F) Vous êtes un(e) Lead data engineer , vous avez l’opportunité..."
+  },
+  {
+    "id": "jooble-fr-264627313572688479",
+    "company": "Claranet",
+    "title": "Ingénieur Data (H/F)",
+    "url": "https://fr.jooble.org/desc/264627313572688479?ckey=data+engineer&rgn=32228&pos=48&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=7&brelb=95&bscr=40.648903&scr=40.648903",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Intitulé du poste Ingénieur Data (H/F) Contrat Contrat à durée... ...data cloud, accompagner les Data Engineers sur les plateformes, et garantir..."
+  },
+  {
+    "id": "jooble-fr--316228930727141427",
+    "company": "Consort Group",
+    "title": "Data Ingénieur H/F",
+    "url": "https://fr.jooble.org/desc/-316228930727141427?ckey=data+engineer&rgn=32228&pos=50&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=634&brelb=100&bscr=40.15672&scr=40.15672",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Agilité. C’est votre mission : Vous êtes passionné·e par l'ingénierie Data, les architectures Cloud et les nouvelles technologies d’intelligence..."
+  },
+  {
+    "id": "jooble-fr--6996541270884905695",
+    "company": "Data Recrutement",
+    "title": "Senior Data Engineer (h/f/n) | MedTech | Paris - flex remote | 80 - 85K",
+    "url": "https://fr.jooble.org/desc/-6996541270884905695?ckey=data+engineer+full+remote&rgn=0&pos=31&groupId=1139180102&elckey=3128172759294413926&p=1&aq=6413648386820488899&cid=1206&jobAge=137&brelb=100&bscr=158.1319&scr=158.1319",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...épicentre des challenges en Data dans une team de 2... ...VOTRE PROFIL : DATA ENGINEER INTERESSÉ PAR L'... ...Télétravail posible : Flex remote POUR EN SAVOIR PLUS..."
+  },
+  {
+    "id": "jooble-fr-7509610383851237084",
+    "company": "RMT Labs",
+    "title": "Data Engineer Senior (H/F)",
+    "url": "https://fr.jooble.org/desc/7509610383851237084?ckey=data+engineer+t%c3%a9l%c3%a9travail&rgn=0&pos=31&groupId=1139180102&elckey=644025508002876945&p=1&aq=8175717786793568185&cid=1206&jobAge=305&brelb=100&bscr=156.1423&scr=156.1423",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...SQL). Vous rejoignez une équipe data et IA qui met des modèles et des... ...CDI – temps partiel (4 h/jour). Télétravail complet. Aucun parrainage de visa..."
+  },
+  {
+    "id": "jooble-fr-546953833191601386",
+    "company": "JEMS",
+    "title": "Data Engineer/Snaplogic H/F (100% télétravail)",
+    "url": "https://fr.jooble.org/desc/546953833191601386?ckey=data+engineer+full+remote&rgn=0&pos=41&groupId=1139180102&elckey=3128172759294413926&p=1&aq=6413648386820488899&cid=1206&jobAge=809&brelb=110&bscr=155.2655&scr=155.2655",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...et exploiter le patrimoine data de nos clients. Nous avons... ...recherchons un(e) Data Engineer/ Snaplogic H/F en CDI, en full télétravail capable de trouver..."
+  },
+  {
+    "id": "jooble-fr-8315749128716303228",
+    "company": "DGTL Performance",
+    "title": "Data Engineer GCP (H/F)",
+    "url": "https://fr.jooble.org/desc/8315749128716303228?ckey=data+engineer+full+remote&rgn=0&pos=44&groupId=1139180102&elckey=3128172759294413926&p=1&aq=6413648386820488899&cid=1206&jobAge=17&brelb=110&bscr=154.75595&scr=154.75595",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...transport aérien, recherche un Data Engineer confirmé pour renforcer son équipe... ...sémantiques Microsoft Power BI. Télétravail : Remote #PMEjob.fr"
+  },
+  {
+    "id": "jooble-fr-2206636389435057258",
+    "company": "Odaseva",
+    "title": "Big Data Engineer",
+    "url": "https://fr.jooble.org/desc/2206636389435057258?ckey=data+engineer+full+remote&rgn=0&pos=15&groupId=1139180102&elckey=3128172759294413926&p=1&aq=6413648386820488899&cid=1206&jobAge=7&brelb=95&bscr=310.2358&scr=310.2358",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...provides enterprise data management and... ...Snowflake & Cloud Engineering: Deeply leverage Databricks... ...office / 2 days remote work. Full time permanent..."
+  },
+  {
+    "id": "jooble-fr--190126337310610985",
+    "company": "Converteo",
+    "title": "Data Engineer H/F - CDI",
+    "url": "https://fr.jooble.org/desc/-190126337310610985?ckey=data+engineer+full+remote&rgn=0&pos=16&groupId=1139180102&elckey=3128172759294413926&p=1&aq=6413648386820488899&cid=1206&jobAge=7&brelb=95&bscr=306.29382&scr=306.29382",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...clients grâce à la Data, l'IA et l'... ...activité Platform Engineering, qui est... ...développement full stack et la gouvernance... ...travailler en remote + participation..."
+  },
+  {
+    "id": "jooble-fr--9202461467423478050",
+    "company": "Betclic Group",
+    "title": "AI-Augmented Data Engineer F/M",
+    "url": "https://fr.jooble.org/desc/-9202461467423478050?ckey=data+engineer+full+remote&rgn=0&pos=19&groupId=1139180102&elckey=3128172759294413926&p=1&aq=6413648386820488899&cid=1206&jobAge=7&brelb=95&bscr=301.41284&scr=301.41284",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...reach their full potential.... ...: flexible remote work and workplace... ...Betclic, data is at the... ...of Data Engineering: cloud-native... .... The real engine is what you..."
+  },
+  {
+    "id": "jooble-fr-6586450010105052899",
+    "company": "Doctolib",
+    "title": "Senior/Staff Data Engineer (x/f/m)",
+    "url": "https://fr.jooble.org/desc/6586450010105052899?ckey=data+engineer+full+remote&rgn=0&pos=20&groupId=1139180102&elckey=3128172759294413926&p=1&aq=6413648386820488899&cid=1206&jobAge=7&brelb=95&bscr=295.95114&scr=295.95114",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "# Senior/Staff Data Engineer (x/f/m) Set a new pulse... ...ParentCare Program: Enjoy full salary coverage (100... ...adaptation of the remote policy, extra days..."
+  },
+  {
+    "id": "jooble-fr--3128216878338545999",
+    "company": "Hugging Face",
+    "title": "Senior Software/Data Engineer, Bot Detection - EMEA Remote",
+    "url": "https://fr.jooble.org/desc/-3128216878338545999?ckey=data+engineer+full+remote&rgn=0&pos=22&groupId=1139180102&elckey=3128172759294413926&p=1&aq=6413648386820488899&cid=1206&jobAge=15&brelb=100&bscr=238.76068&scr=238.76068",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...re looking for an engineer to own the data and modeling side... ...working hours and remote options. We offer... ...Mid-Senior level Full- time Here at Hugging..."
+  },
+  {
+    "id": "jooble-fr-5978855629939806474",
+    "company": "Betclic Group",
+    "title": "Data Platform Engineering Manager",
+    "url": "https://fr.jooble.org/desc/5978855629939806474?ckey=data+engineer+full+remote&rgn=0&pos=24&groupId=1139180102&elckey=3128172759294413926&p=1&aq=6413648386820488899&cid=1206&jobAge=17&brelb=100&bscr=208.40085&scr=208.40085",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...everyone to reach their full potential. With... ...: flexible remote work and workplace... ...volumes. As an Engineering Manager, you lead Data Platform and..."
+  },
+  {
+    "id": "jooble-fr--9092733055381920988",
+    "company": "Skillbourg",
+    "title": "Data Engineer",
+    "url": "https://fr.jooble.org/desc/-9092733055381920988?ckey=data+engineer+full+remote&rgn=0&pos=27&groupId=1139180102&elckey=3128172759294413926&p=1&aq=6413648386820488899&cid=1206&jobAge=329&brelb=100&bscr=164.49255&scr=164.49255",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...candidates. About the Role As a Data Engineer, your focus will be: build data... ...(4 hours per day). Fully remote. No visa sponsorship or visa..."
+  },
+  {
+    "id": "jooble-fr-4693652041759933682",
+    "company": "Capgemini",
+    "title": "Senior Data Engineer",
+    "url": "https://fr.jooble.org/desc/4693652041759933682?ckey=data+engineer+full+remote&rgn=0&pos=32&groupId=1139180102&elckey=3128172759294413926&p=1&aq=6413648386820488899&cid=1206&jobAge=17&brelb=100&bscr=158.00145&scr=158.00145",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...'s Global Insights & Data business is a market... ...native platforms, AI engineering solutions, and industry... ..., client sites, and remote working. Your Role..."
+  },
+  {
+    "id": "jooble-fr-6957123742777165520",
+    "company": "outsight",
+    "title": "Senior Data Engineer",
+    "url": "https://fr.jooble.org/desc/6957123742777165520?ckey=data+engineer+full+remote&rgn=0&pos=33&groupId=1139180102&elckey=3128172759294413926&p=1&aq=6413648386820488899&cid=1206&jobAge=3845&brelb=100&bscr=157.9387&scr=157.9387",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...vehicles using 3D LiDAR data. Operators of... ...team of scientists and engineers drive the development... ...Additionally, our Car Traffic Remote Monitoring product is..."
+  },
+  {
+    "id": "jooble-fr--1984914031642588402",
+    "company": "Voodoo",
+    "title": "Senior Data Engineer - Central Data & Analytics Team",
+    "url": "https://fr.jooble.org/desc/-1984914031642588402?ckey=data+engineer+full+remote&rgn=0&pos=34&groupId=1139180102&elckey=3128172759294413926&p=1&aq=6413648386820488899&cid=1206&jobAge=610&brelb=100&bscr=156.98436&scr=156.98436",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": ".... Team The Engineering & Data team builds innovative... ...-of-the-art growth engine to distribute and... ...in our Paris office Remote Fridays..."
+  },
+  {
+    "id": "jooble-fr-3209076037160448448",
+    "company": "Voodoo SAS",
+    "title": "Finance Data Engineer",
+    "url": "https://fr.jooble.org/desc/3209076037160448448?ckey=data+engineer+full+remote&rgn=0&pos=35&groupId=1139180102&elckey=3128172759294413926&p=1&aq=6413648386820488899&cid=1206&jobAge=7&brelb=95&bscr=156.54485&scr=156.54485",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...way Finance uses data and technology.... ...a Finance Data Engineer to join our... ...Spark - Query engines: Athena, StarRocks... ...office - Remote Fridays..."
+  },
+  {
+    "id": "jooble-fr--5836231517768170936",
+    "company": "Supabase",
+    "title": "Data API Engineer",
+    "url": "https://fr.jooble.org/desc/-5836231517768170936?ckey=data+engineer+full+remote&rgn=0&pos=37&groupId=1139180102&elckey=3128172759294413926&p=1&aq=6413648386820488899&cid=1206&jobAge=833&brelb=100&bscr=156.18971&scr=156.18971",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...THE ROLE We’re looking for a Data API Engineer to join our Data API Team and... ...system. WHAT WE OFFER – Fully Remote We hire globally. We believe..."
+  },
+  {
+    "id": "jooble-fr--2659634395159664239",
+    "company": "Hublo",
+    "title": "Junior Data Engineer (f/h/n)",
+    "url": "https://fr.jooble.org/desc/-2659634395159664239?ckey=data+engineer+full+remote&rgn=0&pos=38&groupId=1139180102&elckey=3128172759294413926&p=1&aq=6413648386820488899&cid=1206&jobAge=610&brelb=100&bscr=155.89668&scr=155.89668",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Junior Data Engineer Join the Hublees’ Team! At Hublo, we believe digital... ...Flexible organisation, with up to 10 remote- working days per month...."
+  },
+  {
+    "id": "jooble-fr-4671124394748220329",
+    "company": "Data Recrutement",
+    "title": "Data Engineer | App Mobile | 40 - 60K€",
+    "url": "https://fr.jooble.org/desc/4671124394748220329?ckey=data+engineer+full+remote&rgn=0&pos=39&groupId=1139180102&elckey=3128172759294413926&p=1&aq=6413648386820488899&cid=1206&jobAge=569&brelb=100&bscr=155.8647&scr=155.8647",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...LinkedIn directement ! MISSION : DATA ENGINEER Concevoir et maintenir une... ...opérationnel Test technique en remote Rencontre physique avec le..."
+  },
+  {
+    "id": "jooble-fr-4777771403447495418",
+    "company": "Keyrock",
+    "title": "Senior Data Engineer",
+    "url": "https://fr.jooble.org/desc/4777771403447495418?ckey=data+engineer+full+remote&rgn=0&pos=40&groupId=1139180102&elckey=3128172759294413926&p=1&aq=6413648386820488899&cid=1206&jobAge=593&brelb=100&bscr=155.29536&scr=155.29536",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Senior Data Engineer About Keyrock Since our beginnings... ...PhDs. Predominantly remote, we have hubs in... ...about what the engine is doing with it...."
+  },
+  {
+    "id": "jooble-fr--7501583681321413785",
+    "company": "Aqemia",
+    "title": "Senior Data Engineer",
+    "url": "https://fr.jooble.org/desc/-7501583681321413785?ckey=data+engineer+full+remote&rgn=0&pos=43&groupId=1139180102&elckey=3128172759294413926&p=1&aq=6413648386820488899&cid=1206&jobAge=856&brelb=100&bscr=155.02727&scr=155.02727",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...on experimental data, and advancing... ...scientists and engineers, including chemists... ...drug discovery engine. Bringing... ...up to two remote days per week...."
+  },
+  {
+    "id": "jooble-fr--6255683688733195934",
+    "company": "Hublo",
+    "title": "Confirmed Data Engineer - Interop (f/h/n)",
+    "url": "https://fr.jooble.org/desc/-6255683688733195934?ckey=data+engineer+full+remote&rgn=0&pos=46&groupId=1139180102&elckey=3128172759294413926&p=1&aq=6413648386820488899&cid=1206&jobAge=700&brelb=100&bscr=154.33698&scr=154.33698",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "... Data Integration Engineer – Interoperability Join the Hublees’ Team! At Hublo,... ...organisation, with up to 10 remote- working days per month. Comprehensive..."
+  },
+  {
+    "id": "jooble-fr--1160021399472857903",
+    "company": "Forums Talents Handicap",
+    "title": "Data Engineer confirmé(e) - Assurance - Lille",
+    "url": "https://fr.jooble.org/desc/-1160021399472857903?ckey=data+engineer&rgn=32228&pos=10&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=17&brelb=110&bscr=80.86015&scr=80.86015",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...sein d'une équipe Agile, accompagné par un chef de projet, en tant que Data Engineer et dans le cadre de nos projets de data management, vous intervenez..."
+  },
+  {
+    "id": "jooble-fr-3113546249405681050",
+    "company": "Decathlon Digital FR",
+    "title": "Data Engineer Confirmed - Core Data Product(f/m/d)",
+    "url": "https://fr.jooble.org/desc/3113546249405681050?ckey=data+engineer&rgn=32228&pos=13&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=367&brelb=100&bscr=80.54993&scr=80.54993",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "... Data Engineer Confirmé.e L'équipe Core Data Product de DECATHLON recherche ses futur-e-s Data Engineers basé·e·s à Lille/Paris. Au cœur de l..."
+  },
+  {
+    "id": "jooble-fr--9132264595176208944",
+    "company": "Devoteam Data Driven France",
+    "title": "Senior Data Engineer Snowflake F/H",
+    "url": "https://fr.jooble.org/desc/-9132264595176208944?ckey=data+engineer&rgn=32228&pos=17&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=545&brelb=100&bscr=80.31344&scr=80.31344",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...collaborateurs qui forment des communautés d’experts sur le Cloud & DevOps, la data et la gestion de projet. Devoteam Lille accompagne ses clients dans une..."
+  },
+  {
+    "id": "jooble-fr--4258837636190191282",
+    "company": "Noveo",
+    "title": "Data Engineer Confirmé(e) H/F",
+    "url": "https://fr.jooble.org/desc/-4258837636190191282?ckey=data+engineer+t%c3%a9l%c3%a9travail&rgn=0&pos=17&groupId=1139180102&elckey=644025508002876945&p=1&aq=8175717786793568185&cid=1206&jobAge=304&brelb=100&bscr=160.4048&scr=160.4048",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...compte, nous recherchons des Data Engineers H/F pour notre agence de Lille... ...: Poste basé à Lille ( télétravail 2 jours/semaine). TJM : 430..."
+  },
+  {
+    "id": "jooble-fr-5549274966468823533",
+    "company": "Groupe BPCE",
+    "title": "Data Engineer F/H",
+    "url": "https://fr.jooble.org/desc/5549274966468823533?ckey=data+engineer&rgn=32228&pos=30&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=7&brelb=95&bscr=80.19278&scr=80.19278",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...notre signature : « Your money, your way » Poste et missions Etre Data Engineer chez Oney, pourquoi c'est mieux?Plus qu'un poste...une mission pour..."
+  },
+  {
+    "id": "jooble-fr-3445478937265340350",
+    "company": "Noveo",
+    "title": "Data Engineer Confirmé H/F",
+    "url": "https://fr.jooble.org/desc/3445478937265340350?ckey=data+engineer+t%c3%a9l%c3%a9travail&rgn=0&pos=44&groupId=1139180102&elckey=644025508002876945&p=1&aq=8175717786793568185&cid=1206&jobAge=112&brelb=100&bscr=155.24966&scr=155.24966",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...développement, nous recherchons 1 Data Engineer Confirmé H/F en CDI ou... ...international. Poste basé à Lille ( télétravail 2 jours par semaine). TJM..."
+  },
+  {
+    "id": "jooble-fr--719756230529650561",
+    "company": "Atecna",
+    "title": "Senior Data Engineer - F/H",
+    "url": "https://fr.jooble.org/desc/-719756230529650561?ckey=data+engineer&rgn=32228&pos=41&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=7&brelb=95&bscr=79.6136&scr=79.6136",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Des missions data à fort impact, une communauté en pleine expansion. Tu... ...selon ta maturité technique, en data engineering dans des contextes exigeants et à..."
+  },
+  {
+    "id": "jooble-fr-7949547110315874074",
+    "company": "Eqiom",
+    "title": "Expert BI / Data engineer H/F",
+    "url": "https://fr.jooble.org/desc/7949547110315874074?ckey=data+engineer&rgn=32228&pos=43&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=7&brelb=95&bscr=68.44467&scr=68.44467",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Autre métier systèmes d'information Intitulé du poste Expert BI / Data engineer H/F Description de la mission EQIOM s'est engagé depuis..."
+  },
+  {
+    "id": "jooble-fr--632906528221082140",
+    "company": "AGH Consulting",
+    "title": "Data Engineer Snowflake / AWS",
+    "url": "https://fr.jooble.org/desc/-632906528221082140?ckey=data+engineer&rgn=32228&pos=49&groupId=81781&elckey=8841563454570184508&p=1&aq=3643864624912627850&cid=1206&jobAge=493&brelb=100&bscr=40.274963&scr=40.274963",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...financiers, vous rejoignez le chapitre Data qui construit les fondations data... ...: 5 ans ou plus en Data Engineering, avec une expérience avérée de Snowflake..."
+  },
+  {
+    "id": "jooble-be-7930336601072386027",
+    "company": "MindWave",
+    "title": "Data Engineer",
+    "url": "https://be.jooble.org/desc/7930336601072386027?ckey=data+engineer+remote&rgn=0&pos=7&groupId=1477433746&elckey=-2485610421326152845&p=1&aq=-6488022444202265499&cid=124&jobAge=180&relb=110&brelb=110&bscr=6172.97&scr=6172.97",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble Belgique",
+    "snippet": "...people-first environment. We are looking for an experienced Data Engineer to join a dynamic, Agile Data Product Team. In this role, you... ...role based in Brussels (2 days/week on-site, 3 days/week remote after onboarding). Non-EU applicants must already hold a valid..."
+  },
+  {
+    "id": "jooble-be-2746268548777552087",
+    "company": "Agilytic",
+    "title": "Senior Data Platform Engineer",
+    "url": "https://be.jooble.org/desc/2746268548777552087?ckey=data+engineer+remote&rgn=0&pos=41&groupId=1477433746&elckey=-2485610421326152845&p=1&aq=-6488022444202265499&cid=124&jobAge=3197&relb=110&brelb=110&bscr=4685.81&scr=4685.81",
+    "first_seen": "2026-12-01",
+    "status": "new",
+    "source": "Jooble Belgique",
+    "snippet": "...reach their goals through the smarter use of data and AI. With over 300 successful projects... ...-makers. As Senior Data Platform Engineer , you are the senior technical reference... ...laptop, and meal vouchers Flexibility on remote working options , as long as it fits..."
   }
 ]
