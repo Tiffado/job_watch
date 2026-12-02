@@ -733,7 +733,7 @@
     "title": "Data Platform Manager (h/f/nb) - CDI",
     "url": "https://jobs.smartrecruiters.com/kiabi/744000163457170",
     "first_seen": "2026-11-24",
-    "status": "new"
+    "status": "expired"
   },
   {
     "id": "https://jobs.smartrecruiters.com/talan/744000163438299",
@@ -789,7 +789,7 @@
     "title": "Azure Data Engineer with Databricks & PySpark",
     "url": "https://jobs.lever.co/jobgether/f48601b3-57a9-4106-a13c-dbf1a5a9657c",
     "first_seen": "2026-12-01",
-    "status": "new"
+    "status": "expired"
   },
   {
     "id": "https://jobs.lever.co/jobgether/34624a07-aadb-410d-8c64-e6ccfebdcca6",
@@ -1387,5 +1387,35 @@
     "status": "new",
     "source": "Jooble Belgique",
     "snippet": "...reach their goals through the smarter use of data and AI. With over 300 successful projects... ...-makers. As Senior Data Platform Engineer , you are the senior technical reference... ...laptop, and meal vouchers Flexibility on remote working options , as long as it fits..."
+  },
+  {
+    "id": "jooble-fr-8344404876836770177",
+    "company": "Smile Group",
+    "title": "DATA Engineer H/F - Lille",
+    "url": "https://fr.jooble.org/desc/8344404876836770177?ckey=data+engineer&rgn=32228&pos=15&groupId=81781&elckey=1476270948295756822&p=1&aq=868933514673755073&cid=1206&jobAge=3&brelb=100&bscr=82.06813&scr=82.06813",
+    "first_seen": "2026-12-02",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...La data chez Smile, ce n’est pas un buzzword, c’est une pratique : des plateformes ouvertes, performantes et durables, pensées pour passer à l’échelle..."
+  },
+  {
+    "id": "jooble-fr--6066218302986245788",
+    "company": "Capgemini",
+    "title": "Senior Data Engineer GCP",
+    "url": "https://fr.jooble.org/desc/-6066218302986245788?ckey=data+engineer&rgn=32228&pos=33&groupId=81781&elckey=1476270948295756822&p=1&aq=868933514673755073&cid=1206&jobAge=18&brelb=95&bscr=81.34158&scr=81.34158",
+    "first_seen": "2026-12-02",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...construction d'un monde plus durable et inclusif. Vos missions En tant que Data Engineer GCP, au sein de la practice Insights & Data, vous serez amené à..."
+  },
+  {
+    "id": "jooble-fr-6520110951904888363",
+    "company": "Daveo",
+    "title": "Ingénieur Data (H/F)",
+    "url": "https://fr.jooble.org/desc/6520110951904888363?ckey=data+engineer&rgn=32228&pos=50&groupId=81781&elckey=1476270948295756822&p=1&aq=868933514673755073&cid=1206&jobAge=677&brelb=100&bscr=41.034065&scr=41.034065",
+    "first_seen": "2026-12-02",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...2025). Description du poste L'industrialisation des plateformes Data (pipelines, ETL, qualité, gouvernance) sur les environnements cloud GCP..."
   }
 ]
