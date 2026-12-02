@@ -61,6 +61,27 @@ Le bouton « Analyser avec Claude » reste disponible pour une analyse ponctuell
 clé API Anthropic (facturée à l'usage) et un profil dans les réglages, et garde le résultat sur le
 téléphone.
 
+## Appli PC
+
+Une appli locale (dossier `pc_app/`, en Streamlit) pour trier les offres et suivre les candidatures
+sur grand écran. Elle travaille sur **les mêmes données que l'appli Android**, lues et écrites sur
+GitHub : ce qui est trié sur l'une apparaît sur l'autre.
+
+- **Lancer** : double-cliquer sur `lancer_job_watch.bat`. Le premier lancement installe un
+  environnement Python dédié (`.venv`, ignoré par Git) ; l'appli s'ouvre ensuite dans le navigateur.
+- **Accès GitHub** : le token de la CLI `gh` (`gh auth login`), ou la variable `GITHUB_TOKEN`.
+- **Vues** : À trier, Sauvegardées, Candidatures, Écartées par le verdict, Supprimées, Toutes ;
+  filtres par mode de travail, ESN, langue, ville et recherche texte ; export CSV.
+- **Tri** : Sauvegarder, Supprimer, Remettre à trier, écrits dans `jobs_feed.json` comme depuis le
+  téléphone.
+- **Suivi de candidature** : étape (postulé, entretien, offre, refus), date d'envoi, date de relance
+  (10 jours après l'envoi par défaut, signalée par ⏰), contact et notes. Ces informations sont
+  personnelles : elles vont dans `suivi.json`, dans le **dépôt privé**, jamais dans ce dépôt public.
+  Une candidature passe aussi l'offre en « Postulé » dans l'appli Android.
+- **Synchronisation** : comme l'appli Android, chaque écriture part de la version lue ; si le fichier
+  a changé entre-temps (script quotidien, téléphone), l'appli relit, réapplique le changement et
+  réessaie.
+
 ## Installation
 
 ### 1. Activer GitHub Pages

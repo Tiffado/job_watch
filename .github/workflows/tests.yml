@@ -19,10 +19,10 @@ jobs:
         with:
           python-version: "3.12"
 
-      - run: pip install requests beautifulsoup4
+      - run: pip install requests beautifulsoup4 -r pc_app/requirements.txt
 
-      - name: Script (filtres, feed)
+      - name: Script et appli PC (filtres, feed, synchro, interface)
         run: python -m unittest discover -s tests
 
-      - name: Appli (affichage, écritures GitHub)
+      - name: Appli mobile (affichage, écritures GitHub)
         run: node tests/test_app.js
