@@ -27,11 +27,16 @@ FEED = [
     {"id": "c", "company": "Acme", "title": "Data Engineer", "url": "https://c", "first_seen": "2026-11-30", "status": "new"},
     {"id": "d", "company": "Neuf", "title": "Data Engineer", "url": "https://d", "first_seen": "2026-12-02", "status": "new"},
     {"id": "e", "company": "Sopra", "title": "Consultant Data", "url": "https://e", "first_seen": "2026-11-20", "status": "applied"},
+    {"id": "f", "company": "Sii", "title": "Data Engineer", "url": "https://f", "first_seen": "2026-11-29", "status": "new"},
+    {"id": "g", "company": "Noveo", "title": "Data Engineer", "url": "https://g", "first_seen": "2026-11-28", "status": "new"},
 ]
 MATCHES = {"updated": "2026-12-01", "matches": {
     "a": {"level": "fort", "analysis": "Lille, CDI", "tags": {"city": "Lille", "work_mode": "hybrid", "esn": False, "english": False}},
     "b": {"level": "moyen", "analysis": "100 % télétravail", "tags": {"city": None, "work_mode": "remote", "esn": True, "english": False}},
     "c": {"level": "faible", "analysis": "Paris", "tags": {"city": "Paris", "work_mode": "hybrid", "esn": False, "english": True}},
+    "f": {"level": "moyen", "analysis": "Lille, CDI 38 à 45 k€", "tags": {"city": "Lille", "contracts": ["cdi"], "salary_k": [38, 45]}},
+    "g": {"level": "moyen", "analysis": "Lille, TJM 430-450 €", "tags": {"city": "Lille", "contracts": ["freelance", "cdi"],
+                                                                         "salary_k": [45, 45], "tjm": [430, 450]}},
 }}
 SUIVI = {"e": {"stage": "postulé", "applied_on": "2026-11-20", "notes": "relancer Paul"}}
 
@@ -45,16 +50,29 @@ class ModelTest(unittest.TestCase):
         return [r["id"] for r in model.apply_filters(rows(), **filters)]
 
     def test_to_sort_view_hides_dismissed_and_sorts_by_level(self):
-        self.assertEqual(self.ids(view="À trier"), ["a", "b", "d"])  # c (faible) masquée ; d pas encore analysée
+        self.assertEqual(self.ids(view="À trier"), ["a", "b", "f", "g", "d"])  # c (faible) masquée ; d pas encore analysée
 
     def test_dismissed_view(self):
         self.assertEqual(self.ids(view="Écartées par le verdict"), ["c"])
 
     def test_filters(self):
         self.assertEqual(self.ids(view="À trier", modes=["remote"]), ["b"])
-        self.assertEqual(self.ids(view="À trier", esn="Hors ESN"), ["a", "d"])
-        self.assertEqual(self.ids(view="À trier", cities=["Lille"]), ["a"])
+        self.assertEqual(self.ids(view="À trier", esn="Hors ESN"), ["a", "f", "g", "d"])
+        self.assertEqual(self.ids(view="À trier", cities=["Lille"]), ["a", "f", "g"])
         self.assertEqual(self.ids(view="Toutes", text="paul"), ["e"])  # recherche aussi dans les notes
+
+    def test_pay_minimums(self):
+        # f : CDI 38-45 k€ sous 47 k€ -> masquée ; g : CDI 45 k€ mais TJM 430-450 € >= 400 -> gardée ;
+        # a, b, d : rémunération non indiquée -> gardées.
+        self.assertEqual(self.ids(view="À trier", pay_minimums=(47, 400)), ["a", "b", "g", "d"])
+        self.assertEqual(self.ids(view="À trier", pay_minimums=(47, 500)), ["a", "b", "d"])
+        self.assertEqual(self.ids(view="À trier", pay_known_only=True), ["f", "g"])
+
+    def test_open_ended_pay_range(self):
+        self.assertTrue(model.reaches([44, None], 47))   # "à partir de 44 k€"
+        self.assertFalse(model.reaches([None, 45], 47))  # "jusqu'à 45 k€"
+        self.assertTrue(model.reaches([45, 50], 47))
+        self.assertEqual(model.pay_label({"salary_k": [44, None], "tjm": [430, 450]}), "dès 44 k€ · TJM 430–450 €")
 
     def test_follow_up_due_ten_days_after_application(self):
         offer = next(r for r in rows() if r["id"] == "e")
@@ -152,12 +170,12 @@ class InterfaceTest(unittest.TestCase):
     def test_starts_on_to_sort_view_with_counters(self):
         self.assertFalse(self.app.exception)
         metrics = {m.label: m.value for m in self.app.metric}
-        self.assertEqual(metrics["À trier"], "3")
+        self.assertEqual(metrics["À trier"], "5")
         self.assertEqual(metrics["À relancer"], "1")
-        self.assertEqual(len(self.app.dataframe[0].value), 3)
+        self.assertEqual(len(self.app.dataframe[0].value), 4)  # f masquée par le minimum de 47 k€
 
     def test_filters_and_views(self):
         self.app.sidebar.radio[1].set_value("Hors ESN").run()  # radio 0 = vue, 1 = ESN
-        self.assertEqual(list(self.app.dataframe[0].value["Société"]), ["Valiuz", "Neuf"])
+        self.assertEqual(list(self.app.dataframe[0].value["Société"]), ["Valiuz", "Noveo", "Neuf"])
         self.app.sidebar.radio[0].set_value("Candidatures").run()
         self.assertEqual(list(self.app.dataframe[0].value["Étape"]), ["postulé"])

@@ -26,6 +26,11 @@ WORK_MODE_LABELS = {"remote": "100 % télétravail", "hybrid": "Hybride", "onsit
 
 VIEWS = ["À trier", "Sauvegardées", "Candidatures", "Écartées par le verdict", "Supprimées", "Toutes"]
 
+# Rémunération minimale visée (réglable dans l'appli).
+MIN_SALARY_K = 47   # CDI : brut annuel, en k€
+MIN_TJM = 400       # freelance et portage : taux journalier, en €
+CONTRACT_LABELS = {"cdi": "CDI", "freelance": "Freelance", "portage": "Portage"}
+
 
 def build_offers(feed: list, matches: dict, suivi: dict) -> list:
     """Une ligne par offre du feed, enrichie du verdict et du suivi."""
@@ -50,6 +55,9 @@ def build_offers(feed: list, matches: dict, suivi: dict) -> list:
             "work_mode": tags.get("work_mode"),
             "esn": bool(tags.get("esn")),
             "english": bool(tags.get("english")),
+            "contracts": tags.get("contracts") or [],
+            "salary_k": tags.get("salary_k"),  # [min, max] en k€ brut annuel, bornes éventuellement nulles
+            "tjm": tags.get("tjm"),            # [min, max] en € par jour
             "stage": follow.get("stage", ""),
             "applied_on": follow.get("applied_on", ""),
             "follow_up_on": follow.get("follow_up_on", ""),
@@ -78,6 +86,46 @@ def needs_follow_up(row: dict, today: date) -> bool:
     return row["stage"] == "postulé" and bool(due) and date.fromisoformat(due) <= today
 
 
+def reaches(pay_range, minimum) -> bool:
+    """La fourchette peut atteindre le minimum : son plafond (ou, à défaut, son plancher) l'atteint.
+
+    Un plafond absent ("à partir de 44 k€") est ouvert : la fourchette peut monter.
+    """
+    low, high = pay_range
+    if high is None:
+        return low is not None  # plafond ouvert : la fourchette peut atteindre le minimum
+    return high >= minimum
+
+
+def has_pay(row: dict) -> bool:
+    return bool(row["salary_k"]) or bool(row["tjm"])
+
+
+def meets_pay(row: dict, min_salary_k: int, min_tjm: int) -> bool:
+    """Rémunération connue et suffisante en CDI ou en freelance / portage.
+
+    Une offre sans rémunération indiquée passe (c'est le cas le plus fréquent).
+    """
+    if not has_pay(row):
+        return True
+    return (bool(row["salary_k"]) and reaches(row["salary_k"], min_salary_k)) or (
+        bool(row["tjm"]) and reaches(row["tjm"], min_tjm))
+
+
+def pay_label(row: dict) -> str:
+    def fmt(pay_range, unit):
+        low, high = pay_range
+        if low is not None and high is not None:
+            return f"{low} {unit}" if low == high else f"{low}–{high} {unit}"
+        return f"dès {low} {unit}" if low is not None else f"jusqu'à {high} {unit}"
+    parts = []
+    if row["salary_k"]:
+        parts.append(fmt(row["salary_k"], "k€"))
+    if row["tjm"]:
+        parts.append("TJM " + fmt(row["tjm"], "€"))
+    return " · ".join(parts)
+
+
 def in_view(row: dict, view: str) -> bool:
     status = row["status"]
     if view == "À trier":
@@ -94,12 +142,19 @@ def in_view(row: dict, view: str) -> bool:
 
 
 def apply_filters(rows: list, *, view: str, modes=None, esn: str = "Toutes", english: str = "Toutes",
-                  cities=None, text: str = "") -> list:
-    """Filtres de la barre latérale ; les listes vides ne filtrent pas."""
+                  cities=None, text: str = "", pay_minimums=None, pay_known_only: bool = False) -> list:
+    """Filtres de la barre latérale ; les listes vides ne filtrent pas.
+
+    pay_minimums : (brut annuel minimum en k€, TJM minimum en €), ou None pour ne pas filtrer.
+    """
     text = text.strip().lower()
     kept = []
     for row in rows:
         if not in_view(row, view):
+            continue
+        if pay_minimums and not meets_pay(row, *pay_minimums):
+            continue
+        if pay_known_only and not has_pay(row):
             continue
         if modes and row["work_mode"] not in modes:
             continue
@@ -160,7 +215,9 @@ def to_csv_rows(rows: list) -> list:
     return [{
         "Niveau": LEVEL_LABELS.get(r["level"], ""), "Société": r["company"], "Poste": r["title"],
         "Ville": r["city"] or "", "Mode": WORK_MODE_LABELS.get(r["work_mode"], ""), "ESN": "oui" if r["esn"] else "",
-        "Anglais": "oui" if r["english"] else "", "Statut": STATUS_LABELS.get(r["status"], r["status"]),
+        "Anglais": "oui" if r["english"] else "",
+        "Contrat": ", ".join(CONTRACT_LABELS.get(c, c) for c in r["contracts"]), "Rémunération": pay_label(r),
+        "Statut": STATUS_LABELS.get(r["status"], r["status"]),
         "Étape": r["stage"], "Candidature": r["applied_on"], "Relance": follow_up_date(r),
         "Contact": r["contact"], "Notes": r["notes"], "Vue le": r["first_seen"], "Source": r["source"], "Lien": r["url"],
     } for r in rows]

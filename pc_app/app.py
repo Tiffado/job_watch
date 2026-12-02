@@ -75,6 +75,15 @@ with st.sidebar:
     cities = st.multiselect("Ville", sorted({r["city"] for r in rows if r["city"]}))
     text = st.text_input("Recherche", placeholder="société, techno, note…")
     st.divider()
+    st.markdown("**Rémunération**")
+    pay_filter = st.toggle("Appliquer les minimums", value=True)
+    min_salary_k = st.number_input("CDI : brut annuel minimum (k€)", min_value=0, max_value=200,
+                                   value=model.MIN_SALARY_K, step=1, disabled=not pay_filter)
+    min_tjm = st.number_input("Freelance / portage : TJM minimum (€)", min_value=0, max_value=2000,
+                              value=model.MIN_TJM, step=10, disabled=not pay_filter)
+    pay_known_only = st.checkbox("Seulement les offres avec rémunération indiquée")
+    st.caption("Une offre sans rémunération indiquée reste affichée, sauf avec la case ci-dessus.")
+    st.divider()
     if st.button("🔄 Rafraîchir depuis GitHub", width="stretch"):
         load_data.clear()
         st.rerun()
@@ -85,7 +94,10 @@ metric_cols = st.columns(4)
 for col, (label, value) in zip(metric_cols, counts.items()):
     col.metric(label, value)
 
-shown = model.apply_filters(rows, view=view, modes=modes, esn=esn, english=english, cities=cities, text=text)
+shown = model.apply_filters(
+    rows, view=view, modes=modes, esn=esn, english=english, cities=cities, text=text,
+    pay_minimums=(min_salary_k, min_tjm) if pay_filter else None, pay_known_only=pay_known_only,
+)
 
 # --- Tableau et détail ---------------------------------------------------------------
 
@@ -106,6 +118,8 @@ with left:
             "Mode": model.WORK_MODE_LABELS.get(r["work_mode"], ""),
             "ESN": "ESN" if r["esn"] else "",
             "Anglais": "EN" if r["english"] else "",
+            "Contrat": ", ".join(model.CONTRACT_LABELS.get(c, c) for c in r["contracts"]),
+            "Rémunération": model.pay_label(r),
             "Étape": r["stage"],
             "Vue le": r["first_seen"],
             "Lien": r["url"],
@@ -143,7 +157,8 @@ with right:
         st.markdown(f"**{offer['company']}** · vue le {offer['first_seen']} · source : {offer['source']}")
         tags = [model.LEVEL_LABELS.get(offer["level"], ""), offer["city"] or "",
                 model.WORK_MODE_LABELS.get(offer["work_mode"], ""), "ESN" if offer["esn"] else "",
-                "Anglais" if offer["english"] else ""]
+                "Anglais" if offer["english"] else "",
+                ", ".join(model.CONTRACT_LABELS.get(c, c) for c in offer["contracts"]), model.pay_label(offer)]
         st.markdown(" · ".join(f"`{t}`" for t in tags if t))
         st.link_button("Ouvrir l'offre", offer["url"], width="stretch")
 
