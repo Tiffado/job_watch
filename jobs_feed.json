@@ -855,7 +855,7 @@
     "title": "Senior/Staff Software Engineer, Data Pipeline",
     "url": "https://jobicy.com/jobs/164676-senior-staff-software-engineer-data-pipeline",
     "first_seen": "2026-12-01",
-    "status": "new",
+    "status": "expired",
     "source": "Jobicy",
     "snippet": "Bloomreach is building the world’s premier agentic platform for personalization.We’re revolutionizing how businesses connect with their customers, building and deploying AI agents to personalize the entire customer journey. We're taking autonomous search mainstream, making product discovery more intuitive and conversational for customers, and more profitable for businesses. We’re making conversati"
   },
@@ -1417,5 +1417,75 @@
     "status": "new",
     "source": "Jooble France",
     "snippet": "...2025). Description du poste L'industrialisation des plateformes Data (pipelines, ETL, qualité, gouvernance) sur les environnements cloud GCP..."
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting",
+    "company": "Sezzle",
+    "title": "Data Engineer II, Credit Reporting",
+    "url": "https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting",
+    "first_seen": "2026-12-03",
+    "status": "new",
+    "source": "We Work Remotely",
+    "snippet": "Headquarters: Turkey URL: https://sezzle.com The salary range for this role is $2,800 - $4,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just tra"
+  },
+  {
+    "id": "jooble-fr--1349621200816131114",
+    "company": "Zenika",
+    "title": "Consultant Data Engineer IA F/H/X - Lille",
+    "url": "https://fr.jooble.org/desc/-1349621200816131114?ckey=data+engineer&rgn=32228&pos=45&groupId=81781&elckey=8500951727704300515&p=1&aq=2024997656309803987&cid=1206&jobAge=29&brelb=100&bscr=55.27627&scr=55.27627",
+    "first_seen": "2026-12-03",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "You will design and industrialize data platforms and pipelines on Google Cloud or other providers, and build the data chains feeding generative AI systems..."
+  },
+  {
+    "id": "jooble-fr-2565419859464820717",
+    "company": "Inetum",
+    "title": "Ingénieur Data confirmé (H/F)",
+    "url": "https://fr.jooble.org/desc/2565419859464820717?ckey=data+engineer&rgn=32228&pos=48&groupId=81781&elckey=8500951727704300515&p=1&aq=2024997656309803987&cid=1206&jobAge=47&brelb=95&bscr=38.452286&scr=38.452286",
+    "first_seen": "2026-12-03",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Vous souhaitez rejoindre des projets Data à forts enjeux et intervenir sur des environnements techniques modernes et exigeants ? Dans le cadre du développement..."
+  },
+  {
+    "id": "jooble-fr-5875025040876676096",
+    "company": "Inetum",
+    "title": "Ingénieur·e Data (H/F)",
+    "url": "https://fr.jooble.org/desc/5875025040876676096?ckey=data+engineer&rgn=32228&pos=50&groupId=81781&elckey=8500951727704300515&p=1&aq=2024997656309803987&cid=1206&jobAge=249&brelb=100&bscr=38.076538&scr=38.076538",
+    "first_seen": "2026-12-03",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Nous recherchons un·e Ingénieur·e Data expérimenté·e pour intervenir sur... ...-delà de votre expertise en Data Engineering, nous recherchons également un..."
+  },
+  {
+    "id": "jooble-fr-1786924323399125689",
+    "company": "Joko",
+    "title": "Data Engineer (Senior /Staff level)",
+    "url": "https://fr.jooble.org/desc/1786924323399125689?ckey=data+engineer+full+remote&rgn=0&pos=4&groupId=1139180102&elckey=6137278811581198901&p=1&aq=-8042894131271171083&cid=1206&jobAge=9&brelb=100&bscr=296.4859&scr=296.4859",
+    "first_seen": "2026-12-03",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...with us!‍♂️ Our Data team The... ...have a strong engineering and tech culture... ...been doing the full- stack work until... ...through: Flexible remote : If you live..."
+  },
+  {
+    "id": "jooble-fr-3186286429241548431",
+    "company": "harmattan-ai",
+    "title": "Drone System Data Acquisition Engineer",
+    "url": "https://fr.jooble.org/desc/3186286429241548431?ckey=data+engineer+full+remote&rgn=0&pos=25&groupId=1139180102&elckey=6137278811581198901&p=1&aq=-8042894131271171083&cid=1206&jobAge=21&brelb=100&bscr=156.27275&scr=156.27275",
+    "first_seen": "2026-12-03",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...execution are expected. As Data Acquisition Engineer and Drone Pilot, you lead the... ...Willingness to travel to remote sites. Bonus: pilot certification..."
+  },
+  {
+    "id": "jooble-fr--7821828632112794792",
+    "company": "Sanofi",
+    "title": "Data & AI Engineer",
+    "url": "https://fr.jooble.org/desc/-7821828632112794792?ckey=data+engineer+full+remote&rgn=0&pos=50&groupId=1139180102&elckey=6137278811581198901&p=1&aq=-8042894131271171083&cid=1206&jobAge=47&brelb=95&bscr=142.12317&scr=142.12317",
+    "first_seen": "2026-12-03",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...regardless of gender. Job title : Data & AI Engineer ● Location: Paris, France... ...RTT depending on your status, remote work up to 2 days/week ~..."
   }
 ]
