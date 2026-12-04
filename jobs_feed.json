@@ -797,7 +797,7 @@
     "title": "Sr Data Platform Engineer",
     "url": "https://jobs.lever.co/jobgether/34624a07-aadb-410d-8c64-e6ccfebdcca6",
     "first_seen": "2026-12-01",
-    "status": "new"
+    "status": "expired"
   },
   {
     "id": "https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting",
@@ -1487,5 +1487,23 @@
     "status": "new",
     "source": "Jooble France",
     "snippet": "...regardless of gender. Job title : Data & AI Engineer ● Location: Paris, France... ...RTT depending on your status, remote work up to 2 days/week ~..."
+  },
+  {
+    "id": "https://jobs.smartrecruiters.com/devoteam/744000165241189",
+    "company": "Devoteam",
+    "title": "Senior Data engineer H/F",
+    "url": "https://jobs.smartrecruiters.com/devoteam/744000165241189",
+    "first_seen": "2026-12-04",
+    "status": "new"
+  },
+  {
+    "id": "https://jobicy.com/jobs/158715-data-analytics-engineer-3",
+    "company": "Ruby Labs",
+    "title": "Data Analytics Engineer",
+    "url": "https://jobicy.com/jobs/158715-data-analytics-engineer-3",
+    "first_seen": "2026-12-04",
+    "status": "new",
+    "source": "Jobicy",
+    "snippet": "About us Ruby Labs is a leading tech company that creates and operates innovative consumer products. We offer a diverse range of opportunities across the health, education, and entertainment industries. Our innovative teams are driving the future of consumer-led products, and we're always looking for passionate individuals to join us. Learn more about our story…"
   }
 ]
