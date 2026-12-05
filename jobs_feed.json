@@ -805,7 +805,7 @@
     "title": "Senior Data Engineer, Credit Reporting",
     "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting",
     "first_seen": "2026-12-01",
-    "status": "new",
+    "status": "expired",
     "source": "We Work Remotely",
     "snippet": "Headquarters: Turkey URL: https://sezzle.com The salary range for this role is $4,500 - $6,000 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just tra"
   },
@@ -815,7 +815,7 @@
     "title": "Senior Data Platform Engineer",
     "url": "https://weworkremotely.com/remote-jobs/upstart-senior-data-platform-engineer",
     "first_seen": "2026-12-01",
-    "status": "new",
+    "status": "expired",
     "source": "We Work Remotely",
     "snippet": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with b"
   },
@@ -825,7 +825,7 @@
     "title": "Principal Software Engineer, Data Lakes",
     "url": "https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer-data-lakes",
     "first_seen": "2026-12-01",
-    "status": "new",
+    "status": "expired",
     "source": "We Work Remotely",
     "snippet": "Headquarters: Remote, Germany, EMEA From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly "
   },
@@ -835,7 +835,7 @@
     "title": "Staff Software Engineer, Data",
     "url": "https://weworkremotely.com/remote-jobs/stability-ai-staff-software-engineer-data",
     "first_seen": "2026-12-01",
-    "status": "new",
+    "status": "expired",
     "source": "We Work Remotely",
     "snippet": "Headquarters: Remote The Team The Data team builds and runs the systems that make Stability AI's data usable, both to operate the business and to train our models. We're a small, collaborative team that works closely with Finance, Marketing, SRE, Security, Product and Research. We focus on outcomes rather than hours, and you'll have deep technical access and the freedom to build. Our stack: AWS (S"
   },
@@ -1424,7 +1424,7 @@
     "title": "Data Engineer II, Credit Reporting",
     "url": "https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting",
     "first_seen": "2026-12-03",
-    "status": "new",
+    "status": "expired",
     "source": "We Work Remotely",
     "snippet": "Headquarters: Turkey URL: https://sezzle.com The salary range for this role is $2,800 - $4,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just tra"
   },
@@ -1502,8 +1502,67 @@
     "title": "Data Analytics Engineer",
     "url": "https://jobicy.com/jobs/158715-data-analytics-engineer-3",
     "first_seen": "2026-12-04",
-    "status": "new",
+    "status": "expired",
     "source": "Jobicy",
     "snippet": "About us Ruby Labs is a leading tech company that creates and operates innovative consumer products. We offer a diverse range of opportunities across the health, education, and entertainment industries. Our innovative teams are driving the future of consumer-led products, and we're always looking for passionate individuals to join us. Learn more about our story…"
+  },
+  {
+    "id": "https://jobicy.com/jobs/149988-software-engineer-data-infrastructure-kafka",
+    "company": "Canonical",
+    "title": "Software Engineer - Data Infrastructure - Kafka",
+    "url": "https://jobicy.com/jobs/149988-software-engineer-data-infrastructure-kafka",
+    "first_seen": "2026-12-05",
+    "status": "new",
+    "source": "Jobicy",
+    "snippet": "Canonical is building a comprehensive automation suite to provide multi-cloud and on-premise data solutions for the enterprise. The data platform team is a collaborative team that develops a managed solutions for a full range of data stores and data technologies, spanning from big data, through NoSQL, cache-layer capabilities, and analytics; all the way to structured…"
+  },
+  {
+    "id": "https://jobicy.com/jobs/149994-software-engineer-data-infrastructure-opensearch-elasticsearch",
+    "company": "Canonical",
+    "title": "Software Engineer - Data Infrastructure - OpenSearch/ElasticSearch",
+    "url": "https://jobicy.com/jobs/149994-software-engineer-data-infrastructure-opensearch-elasticsearch",
+    "first_seen": "2026-12-05",
+    "status": "new",
+    "source": "Jobicy",
+    "snippet": "Canonical is building a comprehensive automation suite to provide multi-cloud and on-premise data solutions for the enterprise. The data platform team is a collaborative team that develops a full range of data stores and data technologies, spanning from big data, through NoSQL, cache-layer capabilities, and analytics; all the way to structured SQL engines. The OpenSearch team…"
+  },
+  {
+    "id": "https://jobicy.com/jobs/149971-software-engineer-data-infrastructure",
+    "company": "Canonical",
+    "title": "Software Engineer - Data Infrastructure",
+    "url": "https://jobicy.com/jobs/149971-software-engineer-data-infrastructure",
+    "first_seen": "2026-12-05",
+    "status": "new",
+    "source": "Jobicy",
+    "snippet": "Canonical is building a comprehensive automation suite to provide multi-cloud and on-premise data solutions for the enterprise. The data platform team is a collaborative team that develops a full range of data stores and data technologies, spanning from big data, through NoSQL, cache-layer capabilities, and analytics; all the way to structured SQL engines. We are facing…"
+  },
+  {
+    "id": "jooble-fr-6801498048674507753",
+    "company": "CGI France",
+    "title": "Data Engineer DBT F/H",
+    "url": "https://fr.jooble.org/desc/6801498048674507753?ckey=data+engineer&rgn=32228&pos=15&groupId=81781&elckey=-7771295341137780143&p=1&aq=8989106380914959654&cid=1206&jobAge=102&brelb=95&bscr=79.39188&scr=79.39188",
+    "first_seen": "2026-12-05",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Description de poste Big Data, Data Science, Data analyse, Data architecture,IA ... Ça n'a pas de secret pour vous? Que vous commenciez votre carrière..."
+  },
+  {
+    "id": "jooble-fr--459466933652200176",
+    "company": "Réseau Talents",
+    "title": "Analytics Engineer - Data & Cloud AWS H/F",
+    "url": "https://fr.jooble.org/desc/-459466933652200176?ckey=data+engineer&rgn=32228&pos=42&groupId=81781&elckey=-7771295341137780143&p=1&aq=8989106380914959654&cid=1206&jobAge=41&brelb=100&bscr=39.935787&scr=39.935787",
+    "first_seen": "2026-12-05",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...utilisateurs actifs quotidiens, la Data constitue un véritable levier... ...client recherche deux Analytics Engineers expérimentés. Vous rejoindrez..."
+  },
+  {
+    "id": "jooble-fr-4677328936499200156",
+    "company": "Jooble France",
+    "title": "Ingénieur Digitalisation & Data Industrielle (H/F)",
+    "url": "https://fr.jooble.org/desc/4677328936499200156?ckey=data+engineer&rgn=32228&pos=49&groupId=81781&elckey=-7771295341137780143&p=1&aq=8989106380914959654&cid=1206&jobAge=401&brelb=110&bscr=29.099085&scr=29.099085",
+    "first_seen": "2026-12-05",
+    "status": "new",
+    "snippet": "...digitalisation des opérations, nous recherchons un Ingénieur Digitalisation & Data Industrielle pour accompagner le déploiement de solutions digitales au..."
   }
 ]
