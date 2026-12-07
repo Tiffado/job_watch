@@ -17,7 +17,8 @@
   {
     "name": "Pennylane",
     "type": "ashby",
-    "token": "pennylane"
+    "token": "pennylane",
+    "location": "any"
   },
   {
     "name": "Contentsquare",
