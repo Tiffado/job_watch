@@ -74,6 +74,12 @@ class ModelTest(unittest.TestCase):
         self.assertTrue(model.reaches([45, 50], 47))
         self.assertEqual(model.pay_label({"salary_k": [44, None], "tjm": [430, 450]}), "dès 44 k€ · TJM 430–450 €")
 
+    def test_priority_employer_shown_first_whatever_the_level(self):
+        matches = {"matches": {**MATCHES["matches"], "c": {**MATCHES["matches"]["c"], "tags": {"priority": True}}}}
+        rows_ = model.build_offers(FEED, matches, SUIVI)
+        self.assertEqual([r["id"] for r in model.apply_filters(rows_, view="À trier")][0], "c")  # faible mais prioritaire
+        self.assertEqual(model.level_label(next(r for r in rows_ if r["id"] == "c")), "⭐ ●○○ Faible")
+
     def test_follow_up_due_ten_days_after_application(self):
         offer = next(r for r in rows() if r["id"] == "e")
         self.assertEqual(model.follow_up_date(offer), "2026-11-30")

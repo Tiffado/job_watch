@@ -137,7 +137,12 @@ Dans `companies.json`, ajouter une entrée avec un `name`, un `type` et ses para
 Options :
 - `"lille_only": true` : métropole lilloise uniquement, sans le télétravail (utilisé pour les ESN,
   dont l'indication de télétravail est peu fiable) ;
-- `"location": "any"` : aucun filtre de lieu.
+- `"location": "any"` : aucun filtre de lieu ;
+- `"roles": "all_data"` : tous les intitulés qui parlent de data (analyste, produit…), pas
+  seulement l'ingénierie ; les stages et alternances restent exclus.
+
+Une offre dont le verdict porte l'étiquette `priority` (employeur prioritaire) est toujours
+affichée et passe en tête de liste, dans l'appli Android comme sur PC, quel que soit son niveau.
 
 Une source dont la clé est absente, ou qui ne répond pas, est ignorée pour ce passage : ses offres
 déjà connues ne sont ni ajoutées ni expirées. Les offres des agrégateurs n'expirent jamais

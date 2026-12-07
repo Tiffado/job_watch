@@ -58,6 +58,7 @@ def build_offers(feed: list, matches: dict, suivi: dict) -> list:
             "contracts": tags.get("contracts") or [],
             "salary_k": tags.get("salary_k"),  # [min, max] en k€ brut annuel, bornes éventuellement nulles
             "tjm": tags.get("tjm"),            # [min, max] en € par jour
+            "priority": bool(tags.get("priority")),  # employeur prioritaire : toujours affichée, en tête
             "stage": follow.get("stage", ""),
             "applied_on": follow.get("applied_on", ""),
             "follow_up_on": follow.get("follow_up_on", ""),
@@ -68,8 +69,8 @@ def build_offers(feed: list, matches: dict, suivi: dict) -> list:
 
 
 def is_dismissed(row: dict) -> bool:
-    """Analysée et jugée sans intérêt (faible, hors cible, pas une vraie offre)."""
-    return row["analysed"] and row["level"] not in ("fort", "moyen")
+    """Analysée et jugée sans intérêt (faible, hors cible, pas une vraie offre), hors employeur prioritaire."""
+    return row["analysed"] and not row["priority"] and row["level"] not in ("fort", "moyen")
 
 
 def follow_up_date(row: dict) -> str:
@@ -110,6 +111,11 @@ def meets_pay(row: dict, min_salary_k: int, min_tjm: int) -> bool:
         return True
     return (bool(row["salary_k"]) and reaches(row["salary_k"], min_salary_k)) or (
         bool(row["tjm"]) and reaches(row["tjm"], min_tjm))
+
+
+def level_label(row: dict) -> str:
+    label = LEVEL_LABELS.get(row["level"], "")
+    return f"⭐ {label}" if row["priority"] else label
 
 
 def pay_label(row: dict) -> str:
@@ -167,9 +173,9 @@ def apply_filters(rows: list, *, view: str, modes=None, esn: str = "Toutes", eng
         if text and text not in f"{row['company']} {row['title']} {row['analysis']} {row['notes']}".lower():
             continue
         kept.append(row)
-    # Meilleurs verdicts d'abord, puis les plus récentes.
+    # Employeur prioritaire d'abord, puis les meilleurs verdicts, puis les plus récentes.
     kept.sort(key=lambda r: r["first_seen"], reverse=True)
-    kept.sort(key=lambda r: LEVEL_RANK.get(r["level"], 2))
+    kept.sort(key=lambda r: (not r["priority"], LEVEL_RANK.get(r["level"], 2)))
     return kept
 
 
@@ -213,7 +219,7 @@ def status_for_stage(stage: str, current_status: str) -> str:
 
 def to_csv_rows(rows: list) -> list:
     return [{
-        "Niveau": LEVEL_LABELS.get(r["level"], ""), "Société": r["company"], "Poste": r["title"],
+        "Niveau": level_label(r), "Société": r["company"], "Poste": r["title"],
         "Ville": r["city"] or "", "Mode": WORK_MODE_LABELS.get(r["work_mode"], ""), "ESN": "oui" if r["esn"] else "",
         "Anglais": "oui" if r["english"] else "",
         "Contrat": ", ".join(CONTRACT_LABELS.get(c, c) for c in r["contracts"]), "Rémunération": pay_label(r),

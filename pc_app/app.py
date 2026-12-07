@@ -111,7 +111,7 @@ with left:
     else:
         table = pd.DataFrame([{
             "⏰": "⏰" if model.needs_follow_up(r, today) else "",
-            "Niveau": model.LEVEL_LABELS.get(r["level"], ""),
+            "Niveau": model.level_label(r),
             "Société": r["company"],
             "Poste": r["title"],
             "Ville": r["city"] or "",
@@ -155,7 +155,7 @@ with right:
         offer = selected
         st.subheader(offer["title"])
         st.markdown(f"**{offer['company']}** · vue le {offer['first_seen']} · source : {offer['source']}")
-        tags = [model.LEVEL_LABELS.get(offer["level"], ""), offer["city"] or "",
+        tags = ["⭐ Prioritaire" if offer["priority"] else "", model.LEVEL_LABELS.get(offer["level"], ""), offer["city"] or "",
                 model.WORK_MODE_LABELS.get(offer["work_mode"], ""), "ESN" if offer["esn"] else "",
                 "Anglais" if offer["english"] else "",
                 ", ".join(model.CONTRACT_LABELS.get(c, c) for c in offer["contracts"]), model.pay_label(offer)]

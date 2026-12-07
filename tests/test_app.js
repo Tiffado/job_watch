@@ -29,6 +29,7 @@ let remote = { version: 1, feed: [
   { id: "j1", title: "J1", url: "https://x/j1", status: "new", first_seen: "2026-12-01" },
   { id: "j2", title: "J2", url: "https://x/j2", status: "new", first_seen: "2026-12-01" },
   { id: "j3", title: "J3", url: "https://x/j3", status: "new", first_seen: "2026-12-01" },
+  { id: "j5", title: "J5", url: "https://x/j5", status: "new", first_seen: "2026-11-01" },
 ] };
 let matchesAvailable = true;
 let puts = 0;
@@ -36,6 +37,7 @@ const matches = { updated: "2026-12-01", matches: {
   j1: { level: "fort", analysis: "PySpark en production.", tags: { esn: true, work_mode: "remote", city: "Lille", english: true } },
   j2: { level: "moyen", analysis: "Écarts cloud." },
   j3: { level: null, analysis: "À vérifier à la main." },
+  j5: { level: "faible", analysis: "Employeur prioritaire.", tags: { priority: true } },
 } };
 const tick = () => new Promise(r => setImmediate(r));
 sandbox.fetch = async (url, opts = {}) => {
@@ -76,9 +78,11 @@ const status = () => Object.fromEntries(remote.feed.map(j => [j.id, j.status]));
   check("verdicts : fort et moyen affichés", page().includes("match-pill match-fort") && page().includes("match-pill match-moyen"));
   check("verdict sans niveau : masqué", !page().includes("<h2>J3</h2>"));
   check("fort avant moyen", page().indexOf("<h2>J1</h2>") < page().indexOf("<h2>J2</h2>"));
-  check("en-tête : compteur sans les offres écartées", sandbox.document.getElementById("sub-status").textContent.startsWith("2 à trier"));
+  check("en-tête : compteur sans les offres écartées", sandbox.document.getElementById("sub-status").textContent.startsWith("3 à trier"));
   check("étiquettes : ville, mode, ESN, anglais", ["📍 Lille", "100 % télétravail", ">ESN<", ">Anglais<"].every(t => page().includes(t)));
-  check("pas d'étiquettes sans verdict étiqueté", (page().match(/class="tags"/g) || []).length === 1);
+  check("pas d'étiquettes sans verdict étiqueté", (page().match(/class="tags"/g) || []).length === 2);
+  check("prioritaire : affichée malgré un verdict faible, en tête, étiquetée",
+    page().includes("⭐ Prioritaire") && page().indexOf("<h2>J5</h2>") < page().indexOf("<h2>J1</h2>"));
 
   matchesAvailable = false;
   app.resetMatches();

@@ -84,9 +84,16 @@ EXCLUDED_PATTERN = re.compile(
 
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")
 
-def matches_keywords(title: str) -> bool:
-    """Intitulé d'un poste d'ingénierie de la donnée, hors contrats étudiants."""
-    if EXCLUDED_PATTERN.search(title) or OTHER_ROLE.search(title):
+def matches_keywords(title: str, all_data_roles: bool = False) -> bool:
+    """Intitulé d'un poste d'ingénierie de la donnée, hors contrats étudiants.
+
+    all_data_roles : tout intitulé qui parle de data (analyste compris), hors contrats étudiants.
+    """
+    if EXCLUDED_PATTERN.search(title):
+        return False
+    if all_data_roles:
+        return bool(DATA_PATTERN.search(title))
+    if OTHER_ROLE.search(title):
         return False
     return bool(DATA_PATTERN.search(title) and ENGINEERING_ROLE.search(title))
 
@@ -146,9 +153,10 @@ def is_relevant(job: dict, source: dict) -> bool:
 
     Dans companies.json : "lille_only": true garde seulement la métropole lilloise
     (ESN, dont le drapeau "remote" est peu fiable) ; "location": "any" désactive
-    le filtre de lieu.
+    le filtre de lieu ; "roles": "all_data" garde tous les intitulés data, pas seulement
+    l'ingénierie.
     """
-    if not matches_keywords(job["title"]):
+    if not matches_keywords(job["title"], all_data_roles=source.get("roles") == "all_data"):
         return False
     if source.get("location") == "any":
         return True

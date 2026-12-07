@@ -198,6 +198,7 @@
   .tag-onsite  { background: #f1ece1; color: #5e584a; border-color: #ddd5c4; }
   .tag-esn     { background: #fbe4e0; color: #8c2d1c; border-color: #efc2b9; }
   .tag-english { background: #ece6f6; color: #4b2d7f; border-color: #d4c7ea; }
+  .tag-priority { background: #fff3c4; color: #6b4e00; border-color: #e8c84a; }
   .match-pill {
     float: right;
     margin-left: 8px;
@@ -581,9 +582,15 @@ function useFeed(json, sha) {
 const INTERESTING_LEVELS = ["fort", "moyen"];
 let showDismissed = false;
 
+// Employeur prioritaire (étiquette posée par le traitement quotidien) : toujours
+// affichée, en tête de liste, quel que soit le verdict.
+function isPriority(job) {
+  return Boolean(batchMatches[job.id]?.tags?.priority);
+}
+
 function isDismissedByBatch(job) {
   const m = batchMatches[job.id];
-  return Boolean(m) && !INTERESTING_LEVELS.includes(m.level);
+  return Boolean(m) && !isPriority(job) && !INTERESTING_LEVELS.includes(m.level);
 }
 
 function toSortList() {
@@ -678,9 +685,9 @@ function render() {
     return;
   }
 
-  // Les meilleurs verdicts d'abord (fort, puis moyen, puis pas encore analysé),
-  // puis les plus récentes.
-  const rank = job => ({ fort: 0, moyen: 1 })[batchMatches[job.id]?.level] ?? 2;
+  // Employeur prioritaire d'abord, puis les meilleurs verdicts (fort, moyen, pas
+  // encore analysé), puis les plus récentes.
+  const rank = job => isPriority(job) ? -1 : ({ fort: 0, moyen: 1 })[batchMatches[job.id]?.level] ?? 2;
   list.sort((a, b) => rank(a) - rank(b) || (b.first_seen || "").localeCompare(a.first_seen || ""));
 
   main.innerHTML = list.map(job => {
@@ -775,6 +782,7 @@ function renderTags(job) {
   const tags = batchMatches[job.id]?.tags;
   if (!tags) return "";
   const chips = [];
+  if (tags.priority) chips.push(`<span class="tag tag-priority">⭐ Prioritaire</span>`);
   if (tags.city) chips.push(`<span class="tag tag-city">📍 ${escapeHtml(tags.city)}</span>`);
   const mode = WORK_MODES[tags.work_mode];
   if (mode) chips.push(`<span class="tag ${mode.cls}">${mode.label}</span>`);

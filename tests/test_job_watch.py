@@ -29,6 +29,13 @@ class TitleFilterTest(unittest.TestCase):
                       "Junior Data Engineer (f/h/n)", "Data Platform Engineering Manager"]:
             self.assertFalse(jw.matches_keywords(title), title)
 
+    def test_all_data_roles_option(self):
+        source = {"name": "P", "location": "any", "roles": "all_data"}
+        for title in ["Senior Data Analyst - Acquisition", "Senior Data Engineer - Analytics", "Data Product Manager"]:
+            self.assertTrue(jw.is_relevant(job(title, "Paris"), source), title)
+        for title in ["Analytics Engineer", "Backend Engineer", "Data Analyst Intern"]:
+            self.assertFalse(jw.is_relevant(job(title, "Paris"), source), title)
+
 
 class LocationFilterTest(unittest.TestCase):
     source = {"name": "S", "type": "lever"}
