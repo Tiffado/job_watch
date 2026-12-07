@@ -1512,7 +1512,7 @@
     "title": "Software Engineer - Data Infrastructure - Kafka",
     "url": "https://jobicy.com/jobs/149988-software-engineer-data-infrastructure-kafka",
     "first_seen": "2026-12-05",
-    "status": "new",
+    "status": "expired",
     "source": "Jobicy",
     "snippet": "Canonical is building a comprehensive automation suite to provide multi-cloud and on-premise data solutions for the enterprise. The data platform team is a collaborative team that develops a managed solutions for a full range of data stores and data technologies, spanning from big data, through NoSQL, cache-layer capabilities, and analytics; all the way to structured…"
   },
@@ -1522,7 +1522,7 @@
     "title": "Software Engineer - Data Infrastructure - OpenSearch/ElasticSearch",
     "url": "https://jobicy.com/jobs/149994-software-engineer-data-infrastructure-opensearch-elasticsearch",
     "first_seen": "2026-12-05",
-    "status": "new",
+    "status": "expired",
     "source": "Jobicy",
     "snippet": "Canonical is building a comprehensive automation suite to provide multi-cloud and on-premise data solutions for the enterprise. The data platform team is a collaborative team that develops a full range of data stores and data technologies, spanning from big data, through NoSQL, cache-layer capabilities, and analytics; all the way to structured SQL engines. The OpenSearch team…"
   },
@@ -1532,7 +1532,7 @@
     "title": "Software Engineer - Data Infrastructure",
     "url": "https://jobicy.com/jobs/149971-software-engineer-data-infrastructure",
     "first_seen": "2026-12-05",
-    "status": "new",
+    "status": "expired",
     "source": "Jobicy",
     "snippet": "Canonical is building a comprehensive automation suite to provide multi-cloud and on-premise data solutions for the enterprise. The data platform team is a collaborative team that develops a full range of data stores and data technologies, spanning from big data, through NoSQL, cache-layer capabilities, and analytics; all the way to structured SQL engines. We are facing…"
   },
@@ -1564,5 +1564,15 @@
     "first_seen": "2026-12-05",
     "status": "new",
     "snippet": "...digitalisation des opérations, nous recherchons un Ingénieur Digitalisation & Data Industrielle pour accompagner le déploiement de solutions digitales au..."
+  },
+  {
+    "id": "jooble-fr--4180769653633848770",
+    "company": "AI Design Render",
+    "title": "Data Engineer confirmé (H/F)",
+    "url": "https://fr.jooble.org/desc/-4180769653633848770?ckey=data+engineer+t%c3%a9l%c3%a9travail&rgn=0&pos=23&groupId=1139180102&elckey=6242662763749064041&p=1&aq=-8460689387803147089&cid=1206&jobAge=429&brelb=100&bscr=148.9545&scr=148.9545",
+    "first_seen": "2026-12-07",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...SQL). Vous rejoignez une équipe data et IA qui met des modèles et des... ...du poste CDI – temps plein. Télétravail complet. Aucun parrainage de visa..."
   }
 ]
