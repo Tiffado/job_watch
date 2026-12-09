@@ -1603,5 +1603,41 @@
     "status": "new",
     "source": "Jooble France",
     "snippet": "...to reach their full potential. With... ...balance: flexible remote work and... ...As a Security Engineer, you will join... ...with a focus on Data and Sports Betting..."
+  },
+  {
+    "id": "https://jobs.lever.co/jobgether/175ad5c8-9228-49b5-9d65-76141b5cfa83",
+    "company": "Jobgether",
+    "title": "Data Engineer",
+    "url": "https://jobs.lever.co/jobgether/175ad5c8-9228-49b5-9d65-76141b5cfa83",
+    "first_seen": "2026-12-09",
+    "status": "new"
+  },
+  {
+    "id": "https://jobs.lever.co/jobgether/721cae77-a767-4ada-abeb-35d2ce684de1",
+    "company": "Jobgether",
+    "title": "Senior Backend Engineer, Billing, and Data",
+    "url": "https://jobs.lever.co/jobgether/721cae77-a767-4ada-abeb-35d2ce684de1",
+    "first_seen": "2026-12-09",
+    "status": "new"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+    "company": "Grafana Labs",
+    "title": "Senior Backend Engineer - Databases - Analytics | US | Remote",
+    "url": "https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+    "first_seen": "2026-12-09",
+    "status": "new",
+    "source": "We Work Remotely",
+    "snippet": "Headquarters: United States (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observabili"
+  },
+  {
+    "id": "jooble-fr--363209108500048974",
+    "company": "Innova Solutions",
+    "title": "Data Engineer - CI/CD",
+    "url": "https://fr.jooble.org/desc/-363209108500048974?ckey=data+engineer+full+remote&rgn=0&pos=15&groupId=1139180102&elckey=-2834446973551333864&p=1&aq=-5549795526186752603&cid=1206&jobAge=215&brelb=100&bscr=288.58722&scr=288.58722",
+    "first_seen": "2026-12-09",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "💻 Data Engineer - CI/CD 📍 Localisation : Full-remote (environ 5 déplacements par an sur Marseille) 💼 Contrat : Freelance ou portage salarial 💰 Rémunération..."
   }
 ]
