@@ -1639,5 +1639,25 @@
     "status": "new",
     "source": "Jooble France",
     "snippet": "💻 Data Engineer - CI/CD 📍 Localisation : Full-remote (environ 5 déplacements par an sur Marseille) 💼 Contrat : Freelance ou portage salarial 💰 Rémunération..."
+  },
+  {
+    "id": "jooble-fr--748358927770865760",
+    "company": "IPPON Technologies",
+    "title": "Data Engineer H/F",
+    "url": "https://fr.jooble.org/desc/-748358927770865760?ckey=data+engineer&rgn=32228&pos=23&groupId=81781&elckey=-5892955298791279410&p=1&aq=-2494259633922314568&cid=1206&jobAge=24&brelb=100&bscr=72.800804&scr=72.800804",
+    "first_seen": "2026-12-10",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Le poste : - Intervenir sur les data platforms de nos clients pour... ...première solide expérience en data engineering, vous maîtrisez quelques technologies..."
+  },
+  {
+    "id": "jooble-be--8173823893955342200",
+    "company": "Fincons Group",
+    "title": "Azure Data Engineer",
+    "url": "https://be.jooble.org/desc/-8173823893955342200?ckey=data+engineer+remote&rgn=0&pos=13&groupId=1477433746&elckey=6674007565705081781&p=1&aq=2183518150732031526&cid=124&jobAge=48&relb=100&brelb=100&bscr=5261.986&scr=5261.986",
+    "first_seen": "2026-12-10",
+    "status": "new",
+    "source": "Jooble Belgique",
+    "snippet": "...our client, we are looking for a: AZURE DATA ENGINEER The client is looking for two... ...experience working with relational database engines such as SQL Server and Oracle. Excellent... ...: English B2+. Smart working: Remote opportunity based in Europe. Availability..."
   }
 ]
