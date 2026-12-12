@@ -373,7 +373,7 @@
     "title": "Data Engineer Confirmed - Core Data Product(f/m/d)   ",
     "url": "https://job-boards.eu.greenhouse.io/decathlontechnology/jobs/4794463101",
     "first_seen": "2026-11-16",
-    "status": "new"
+    "status": "expired"
   },
   {
     "id": "https://job-boards.eu.greenhouse.io/decathlontechnology/jobs/5015006101",
@@ -1659,5 +1659,21 @@
     "status": "new",
     "source": "Jooble Belgique",
     "snippet": "...our client, we are looking for a: AZURE DATA ENGINEER The client is looking for two... ...experience working with relational database engines such as SQL Server and Oracle. Excellent... ...: English B2+. Smart working: Remote opportunity based in Europe. Availability..."
+  },
+  {
+    "id": "https://jobs.smartrecruiters.com/devoteam/744000166614639",
+    "company": "Devoteam",
+    "title": "Data engineer GCP / Bigquery F/H",
+    "url": "https://jobs.smartrecruiters.com/devoteam/744000166614639",
+    "first_seen": "2026-12-12",
+    "status": "new"
+  },
+  {
+    "id": "https://jobs.smartrecruiters.com/devoteam/744000166613829",
+    "company": "Devoteam",
+    "title": "Analytics engineer / Data engineer dbt F/H",
+    "url": "https://jobs.smartrecruiters.com/devoteam/744000166613829",
+    "first_seen": "2026-12-12",
+    "status": "new"
   }
 ]
