@@ -1675,5 +1675,25 @@
     "url": "https://jobs.smartrecruiters.com/devoteam/744000166613829",
     "first_seen": "2026-12-12",
     "status": "new"
+  },
+  {
+    "id": "jooble-fr--7064323319921438570",
+    "company": "Brevo",
+    "title": "Senior Platform Engineer - Data Storage",
+    "url": "https://fr.jooble.org/desc/-7064323319921438570?ckey=data+engineer+full+remote&rgn=0&pos=35&groupId=1139180102&elckey=4493971443455509670&p=1&aq=905716233526075794&cid=1206&jobAge=40&brelb=100&bscr=155.00465&scr=155.00465",
+    "first_seen": "2026-12-12",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Senior Platform Engineer. The ideal... ...managing any of the data engines: NoSQL, SQL,... ...Must own full lifecycle of... ...for life : A remote- friendly setup..."
+  },
+  {
+    "id": "jooble-fr--3365024189637059969",
+    "company": "Hublo",
+    "title": "Tech Lead Data & ML Platform Engineer(f/h/n)",
+    "url": "https://fr.jooble.org/desc/-3365024189637059969?ckey=data+engineer+full+remote&rgn=0&pos=49&groupId=1139180102&elckey=4493971443455509670&p=1&aq=905716233526075794&cid=1206&jobAge=400&brelb=100&bscr=119.33551&scr=119.33551",
+    "first_seen": "2026-12-12",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Platform Engineer – Data & ML/AI Join the Hublees’ Team! At Hublo, we believe... ...organisation, with up to 10 remote- working days per month...."
   }
 ]
