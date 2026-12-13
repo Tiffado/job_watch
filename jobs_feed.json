@@ -845,7 +845,7 @@
     "title": "Senior Data Engineer",
     "url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
     "first_seen": "2026-12-01",
-    "status": "new",
+    "status": "expired",
     "source": "Remotive",
     "snippet": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior React Full-stack Engineers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contra"
   },
@@ -1695,5 +1695,35 @@
     "status": "new",
     "source": "Jooble France",
     "snippet": "...Platform Engineer – Data & ML/AI Join the Hublees’ Team! At Hublo, we believe... ...organisation, with up to 10 remote- working days per month...."
+  },
+  {
+    "id": "https://jobicy.com/jobs/161693-finops-data-engineer",
+    "company": "Supabase",
+    "title": "FinOps Data Engineer",
+    "url": "https://jobicy.com/jobs/161693-finops-data-engineer",
+    "first_seen": "2026-12-13",
+    "status": "new",
+    "source": "Jobicy",
+    "snippet": "About the Role We're looking for a FinOps Data Engineer to help drive cost optimization and cloud financial governance across our AWS infrastructure and GCP footprint. You'll work cross-functionally with Engineering, Finance, and Product to find and ship savings, build the tooling necessary to maximize efficiency of every dollar spent in the cloud, and cultivate…"
+  },
+  {
+    "id": "jooble-fr--7367237242760736627",
+    "company": "(0122) Sanofi Winthrop Industrie",
+    "title": "Data & AI Engineer",
+    "url": "https://fr.jooble.org/desc/-7367237242760736627?ckey=data+engineer+full+remote&rgn=0&pos=45&groupId=1139180102&elckey=1847735678745989430&p=1&aq=-4786218682001943985&cid=1206&jobAge=263&brelb=100&bscr=150.58115&scr=150.58115",
+    "first_seen": "2026-12-13",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...of gender. Job title : Data & AI Engineer Location: Paris Work arrangements... ...RTT depending on your status, remote work up to 2 days/week ~..."
+  },
+  {
+    "id": "jooble-fr-6934085877359298250",
+    "company": "(0122) Sanofi Winthrop Industrie",
+    "title": "Data and AI Engineer",
+    "url": "https://fr.jooble.org/desc/6934085877359298250?ckey=data+engineer+full+remote&rgn=0&pos=48&groupId=1139180102&elckey=1847735678745989430&p=1&aq=-4786218682001943985&cid=1206&jobAge=95&brelb=100&bscr=148.98853&scr=148.98853",
+    "first_seen": "2026-12-13",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...langue de travail. Job Title: Data & AI Engineer Location: Lyon, France... ...RTT depending on your status, remote work up to 2 days/week ~ Transportation..."
   }
 ]
