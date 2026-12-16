@@ -1735,5 +1735,15 @@
     "status": "new",
     "source": "Jooble France",
     "snippet": "...Contexte : Dans le cadre de l'évolution de sa Data Platform, une équipe technique recherche un Data Engineer orienté Support et Data Platform pour..."
+  },
+  {
+    "id": "https://jobicy.com/jobs/169462-platform-engineering-lead-gn-data-intelligence-platform",
+    "company": "Actian",
+    "title": "Platform Engineering Lead [gn] – Data Intelligence Platform",
+    "url": "https://jobicy.com/jobs/169462-platform-engineering-lead-gn-data-intelligence-platform",
+    "first_seen": "2026-12-16",
+    "status": "new",
+    "source": "Jobicy",
+    "snippet": "About Actian Actian is the company behind the Data Intelligence Platform — an enterprise solution that helps organisations discover, govern, and trust their data at scale. Our platform connects metadata, data lineage, data quality, and business context into a single knowledge graph, enabling enterprises to turn raw data into reliable decisions and providing the trusted…"
   }
 ]
