@@ -1610,7 +1610,7 @@
     "title": "Data Engineer",
     "url": "https://jobs.lever.co/jobgether/175ad5c8-9228-49b5-9d65-76141b5cfa83",
     "first_seen": "2026-12-09",
-    "status": "new"
+    "status": "expired"
   },
   {
     "id": "https://jobs.lever.co/jobgether/721cae77-a767-4ada-abeb-35d2ce684de1",
@@ -1618,7 +1618,7 @@
     "title": "Senior Backend Engineer, Billing, and Data",
     "url": "https://jobs.lever.co/jobgether/721cae77-a767-4ada-abeb-35d2ce684de1",
     "first_seen": "2026-12-09",
-    "status": "new"
+    "status": "expired"
   },
   {
     "id": "https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
@@ -1745,5 +1745,25 @@
     "status": "new",
     "source": "Jobicy",
     "snippet": "About Actian Actian is the company behind the Data Intelligence Platform — an enterprise solution that helps organisations discover, govern, and trust their data at scale. Our platform connects metadata, data lineage, data quality, and business context into a single knowledge graph, enabling enterprises to turn raw data into reliable decisions and providing the trusted…"
+  },
+  {
+    "id": "jooble-fr--7471333515209871596",
+    "company": "Trust Wallet",
+    "title": "Senior Data Engineer",
+    "url": "https://fr.jooble.org/desc/-7471333515209871596?ckey=data+engineer+full+remote&rgn=0&pos=39&groupId=1139180102&elckey=-2726111647103000181&p=1&aq=2886838590880190469&cid=1206&jobAge=15&brelb=100&bscr=155.34181&scr=155.34181",
+    "first_seen": "2026-12-17",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Role As a Senior Data Engineer , you will build and... ...DynamoDB or an OLAP engine) and caching strategy... ...a global and fully remote role. You must have..."
+  },
+  {
+    "id": "jooble-fr-3024446249398052071",
+    "company": "Forums Talents Handicap",
+    "title": "Data Engineer - Transport - Lille",
+    "url": "https://fr.jooble.org/desc/3024446249398052071?ckey=data+engineer&rgn=32228&pos=17&groupId=81781&elckey=-5800930012492308055&p=1&aq=3279175394271976265&cid=1206&jobAge=15&brelb=110&bscr=80.01456&scr=80.01456",
+    "first_seen": "2026-12-17",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...sein d'une équipe Agile, accompagné par un chef de projet, en tant que Data Engineer et dans le cadre de nos projets de data management dans secteur du..."
   }
 ]
