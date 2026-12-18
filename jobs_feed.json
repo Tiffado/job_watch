@@ -1765,5 +1765,33 @@
     "status": "new",
     "source": "Jooble France",
     "snippet": "...sein d'une équipe Agile, accompagné par un chef de projet, en tant que Data Engineer et dans le cadre de nos projets de data management dans secteur du..."
+  },
+  {
+    "id": "https://jobs.lever.co/jobgether/03aee759-f48c-4a3e-a1ed-e8e547302bbf",
+    "company": "Jobgether",
+    "title": "Senior Data Expert position",
+    "url": "https://jobs.lever.co/jobgether/03aee759-f48c-4a3e-a1ed-e8e547302bbf",
+    "first_seen": "2026-12-18",
+    "status": "new"
+  },
+  {
+    "id": "https://jobicy.com/jobs/169638-data-engineer-8",
+    "company": "Elevenlabs",
+    "title": "Data Engineer",
+    "url": "https://jobicy.com/jobs/169638-data-engineer-8",
+    "first_seen": "2026-12-18",
+    "status": "new",
+    "source": "Jobicy",
+    "snippet": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of…"
+  },
+  {
+    "id": "jooble-be-4303425037288835878",
+    "company": "Oliver James Associates",
+    "title": "Oliver James Associates - Data Engineer",
+    "url": "https://be.jooble.org/away/4303425037288835878?p=1&pos=3&rgn=0&cid=124&ckey=data+engineer+remote&jobAge=21&relb=157&brelb=110&scr=7447.464845454546&bscr=5217.969&aq=7830244632835556312&elckey=7097838795799971084",
+    "first_seen": "2026-12-18",
+    "status": "new",
+    "source": "Jooble Belgique",
+    "snippet": "As a Data Engineer Consultant on this mandate, you will design, build, and industrialize reliable data pipelines and curated data assets that... ...to 3 days on site (flexible around team and sprint needs) and remote work the rest of the week. Mindset & soft skills:..."
   }
 ]
