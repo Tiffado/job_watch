@@ -1702,7 +1702,7 @@
     "title": "FinOps Data Engineer",
     "url": "https://jobicy.com/jobs/161693-finops-data-engineer",
     "first_seen": "2026-12-13",
-    "status": "new",
+    "status": "expired",
     "source": "Jobicy",
     "snippet": "About the Role We're looking for a FinOps Data Engineer to help drive cost optimization and cloud financial governance across our AWS infrastructure and GCP footprint. You'll work cross-functionally with Engineering, Finance, and Product to find and ship savings, build the tooling necessary to maximize efficiency of every dollar spent in the cloud, and cultivate…"
   },
@@ -1793,5 +1793,95 @@
     "status": "new",
     "source": "Jooble Belgique",
     "snippet": "As a Data Engineer Consultant on this mandate, you will design, build, and industrialize reliable data pipelines and curated data assets that... ...to 3 days on site (flexible around team and sprint needs) and remote work the rest of the week. Mindset & soft skills:..."
+  },
+  {
+    "id": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-frontend-developer-data-visualisation-english-and-french-france-95032",
+    "company": "Intetics 2",
+    "title": "Frontend Developer (Data Visualisation) (English and French)",
+    "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-frontend-developer-data-visualisation-english-and-french-france-95032",
+    "first_seen": "2026-12-19",
+    "status": "new",
+    "source": "Arbeitnow",
+    "snippet": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Frontend Developer (Data Visualisation) to join our team and provide exceptional customer support. Project Description The specialist will create intuit"
+  },
+  {
+    "id": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-engineer-english-and-french-france-193717",
+    "company": "Intetics 2",
+    "title": "Data Engineer (English and French)",
+    "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-engineer-english-and-french-france-193717",
+    "first_seen": "2026-12-19",
+    "status": "new",
+    "source": "Arbeitnow",
+    "snippet": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Data Engineer to join our team and provide exceptional customer support. Project Description The specialist will build reliable data pipelines that supp"
+  },
+  {
+    "id": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-architect-english-and-french-france-496125",
+    "company": "Intetics 2",
+    "title": "Data Architect (English and French)",
+    "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-architect-english-and-french-france-496125",
+    "first_seen": "2026-12-19",
+    "status": "new",
+    "source": "Arbeitnow",
+    "snippet": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Data Architect to join our team and provide exceptional customer support. Project Description The specialist will shape scalable data platforms that sup"
+  },
+  {
+    "id": "https://jobicy.com/jobs/155730-senior-software-engineer-data-pipeline",
+    "company": "Bloomreach",
+    "title": "Senior Software Engineer, Data Pipeline",
+    "url": "https://jobicy.com/jobs/155730-senior-software-engineer-data-pipeline",
+    "first_seen": "2026-12-19",
+    "status": "new",
+    "source": "Jobicy",
+    "snippet": "Bloomreach is building the world’s premier agentic platform for personalization.We’re revolutionizing how businesses connect with their customers, building and deploying AI agents to personalize the entire customer journey. We're taking autonomous search mainstream, making product discovery more intuitive and conversational for customers, and more profitable for businesses. We’re making conversati"
+  },
+  {
+    "id": "jooble-fr-6899935086063644246",
+    "company": "Mistral",
+    "title": "Applied AI, Frontier Data Engineering, Staff",
+    "url": "https://fr.jooble.org/desc/6899935086063644246?ckey=data+engineer+full+remote&rgn=0&pos=24&groupId=1139180102&elckey=-2593708598218859352&p=1&aq=3315298776827226556&cid=1206&jobAge=1046&brelb=100&bscr=272.87567&scr=272.87567",
+    "first_seen": "2026-12-19",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Applied AI, Frontier Data Engineering, Staff, you will... ...details Location: Remote, from France, United... ...Employment type: Full- time Languages: English..."
+  },
+  {
+    "id": "jooble-fr--236634338414238291",
+    "company": "Terac",
+    "title": "LLM and Data Engineers: Interview on AI-Native Development",
+    "url": "https://fr.jooble.org/desc/-236634338414238291?ckey=data+engineer+full+remote&rgn=0&pos=34&groupId=1139180102&elckey=-2593708598218859352&p=1&aq=3315298776827226556&cid=1206&jobAge=86&brelb=100&bscr=163.63191&scr=163.63191",
+    "first_seen": "2026-12-19",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...a paid study on how engineering teams build and scale... ...standards for large-scale data engineering. How... ...participate in a remote, AI-moderated interview..."
+  },
+  {
+    "id": "jooble-fr-2439661885296472398",
+    "company": "IXO",
+    "title": "Data Engineer — Early Career",
+    "url": "https://fr.jooble.org/desc/2439661885296472398?ckey=data+engineer+full+remote&rgn=0&pos=36&groupId=1139180102&elckey=-2593708598218859352&p=1&aq=3315298776827226556&cid=1206&jobAge=1022&brelb=100&bscr=162.7778&scr=162.7778",
+    "first_seen": "2026-12-19",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...troubleshoot and document data infrastructure and... ...~1–3 years in data engineering, ETL or a related professional... ...and eligibility ~ Remote work; country..."
+  },
+  {
+    "id": "jooble-fr--2854231472888709909",
+    "company": "IXO",
+    "title": "Big Data Engineer",
+    "url": "https://fr.jooble.org/desc/-2854231472888709909?ckey=data+engineer+full+remote&rgn=0&pos=37&groupId=1139180102&elckey=-2593708598218859352&p=1&aq=3315298776827226556&cid=1206&jobAge=1142&brelb=100&bscr=159.1095&scr=159.1095",
+    "first_seen": "2026-12-19",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...dependable large-scale data pipelines and explain... ...Hands-on experience engineering large data pipelines.... ...and eligibility ~ Remote work; country restrictions..."
+  },
+  {
+    "id": "jooble-be--4338906268071149346",
+    "company": "European Dynamics",
+    "title": "BI & Data Engineer",
+    "url": "https://be.jooble.org/desc/-4338906268071149346?ckey=data+engineer+remote&rgn=0&pos=16&groupId=1477433746&elckey=-8207491778839426123&p=1&aq=-4144352176409387829&cid=124&jobAge=230&relb=100&brelb=100&bscr=5142.803&scr=5142.803",
+    "first_seen": "2026-12-19",
+    "status": "new",
+    "source": "Jooble Belgique",
+    "snippet": "...We currently have a vacancy for a BI & Data Engineer fluent in English, to offer his/her services as an expert remotely (within EU) . In the context of the first assignment... ...Data analysis Job details Location: Remote, from Belgium Experience: 6–11 years Education..."
   }
 ]
