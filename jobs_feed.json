@@ -1883,5 +1883,23 @@
     "status": "new",
     "source": "Jooble Belgique",
     "snippet": "...We currently have a vacancy for a BI & Data Engineer fluent in English, to offer his/her services as an expert remotely (within EU) . In the context of the first assignment... ...Data analysis Job details Location: Remote, from Belgium Experience: 6–11 years Education..."
+  },
+  {
+    "id": "https://jobs.lever.co/jobgether/f0d2e134-15b2-4e98-8927-9211b8d2a8e3",
+    "company": "Jobgether",
+    "title": "Senior Database / Data Migration Engineer (PostgreSQL)",
+    "url": "https://jobs.lever.co/jobgether/f0d2e134-15b2-4e98-8927-9211b8d2a8e3",
+    "first_seen": "2026-12-21",
+    "status": "new"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "company": "Doximity",
+    "title": "Senior Software Engineer, Data Platform",
+    "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "first_seen": "2026-12-21",
+    "status": "new",
+    "source": "We Work Remotely",
+    "snippet": "Headquarters: San Francisco, CA or Remote (U.S.) Location : This role is remote in the United States, Canada, or some countries in South America. Visa sponsorship is not available for this role. Doximity is the leading clinical AI company with the largest network of U.S. clinicians. Doximity’s AI-powered workflow platform is trusted by over 85% of U.S. physicians and 300+ health systems. Doximity'"
   }
 ]
