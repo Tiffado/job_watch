@@ -1742,7 +1742,7 @@
     "title": "Platform Engineering Lead [gn] – Data Intelligence Platform",
     "url": "https://jobicy.com/jobs/169462-platform-engineering-lead-gn-data-intelligence-platform",
     "first_seen": "2026-12-16",
-    "status": "new",
+    "status": "expired",
     "source": "Jobicy",
     "snippet": "About Actian Actian is the company behind the Data Intelligence Platform — an enterprise solution that helps organisations discover, govern, and trust their data at scale. Our platform connects metadata, data lineage, data quality, and business context into a single knowledge graph, enabling enterprises to turn raw data into reliable decisions and providing the trusted…"
   },
@@ -1780,7 +1780,7 @@
     "title": "Data Engineer",
     "url": "https://jobicy.com/jobs/169638-data-engineer-8",
     "first_seen": "2026-12-18",
-    "status": "new",
+    "status": "expired",
     "source": "Jobicy",
     "snippet": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of…"
   },
@@ -1800,7 +1800,7 @@
     "title": "Frontend Developer (Data Visualisation) (English and French)",
     "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-frontend-developer-data-visualisation-english-and-french-france-95032",
     "first_seen": "2026-12-19",
-    "status": "new",
+    "status": "expired",
     "source": "Arbeitnow",
     "snippet": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Frontend Developer (Data Visualisation) to join our team and provide exceptional customer support. Project Description The specialist will create intuit"
   },
@@ -1810,7 +1810,7 @@
     "title": "Data Engineer (English and French)",
     "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-engineer-english-and-french-france-193717",
     "first_seen": "2026-12-19",
-    "status": "new",
+    "status": "expired",
     "source": "Arbeitnow",
     "snippet": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Data Engineer to join our team and provide exceptional customer support. Project Description The specialist will build reliable data pipelines that supp"
   },
@@ -1820,7 +1820,7 @@
     "title": "Data Architect (English and French)",
     "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-architect-english-and-french-france-496125",
     "first_seen": "2026-12-19",
-    "status": "new",
+    "status": "expired",
     "source": "Arbeitnow",
     "snippet": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Data Architect to join our team and provide exceptional customer support. Project Description The specialist will shape scalable data platforms that sup"
   },
@@ -1901,5 +1901,15 @@
     "status": "new",
     "source": "We Work Remotely",
     "snippet": "Headquarters: San Francisco, CA or Remote (U.S.) Location : This role is remote in the United States, Canada, or some countries in South America. Visa sponsorship is not available for this role. Doximity is the leading clinical AI company with the largest network of U.S. clinicians. Doximity’s AI-powered workflow platform is trusted by over 85% of U.S. physicians and 300+ health systems. Doximity'"
+  },
+  {
+    "id": "jooble-fr--253847177128120912",
+    "company": "Resend",
+    "title": "Data Engineer",
+    "url": "https://fr.jooble.org/desc/-253847177128120912?ckey=data+engineer+full+remote&rgn=0&pos=21&groupId=1139180102&elckey=-6477814023294871776&p=1&aq=3954396839155428999&cid=1206&jobAge=15&brelb=100&bscr=170.56415&scr=170.56415",
+    "first_seen": "2026-12-22",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...you’ll work alongside other data and software engineers to plan and architect Resend... ...data. This role is fully remote, based in the Americas or European..."
   }
 ]
