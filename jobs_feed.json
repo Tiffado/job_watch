@@ -781,7 +781,7 @@
     "title": "Sr Data Platform Engineer",
     "url": "https://job-boards.greenhouse.io/dataiku/jobs/6270038004",
     "first_seen": "2026-12-01",
-    "status": "new"
+    "status": "expired"
   },
   {
     "id": "https://jobs.lever.co/jobgether/f48601b3-57a9-4106-a13c-dbf1a5a9657c",
@@ -1772,7 +1772,7 @@
     "title": "Senior Data Expert position",
     "url": "https://jobs.lever.co/jobgether/03aee759-f48c-4a3e-a1ed-e8e547302bbf",
     "first_seen": "2026-12-18",
-    "status": "new"
+    "status": "expired"
   },
   {
     "id": "https://jobicy.com/jobs/169638-data-engineer-8",
@@ -1898,7 +1898,7 @@
     "title": "Senior Software Engineer, Data Platform",
     "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
     "first_seen": "2026-12-21",
-    "status": "new",
+    "status": "expired",
     "source": "We Work Remotely",
     "snippet": "Headquarters: San Francisco, CA or Remote (U.S.) Location : This role is remote in the United States, Canada, or some countries in South America. Visa sponsorship is not available for this role. Doximity is the leading clinical AI company with the largest network of U.S. clinicians. Doximity’s AI-powered workflow platform is trusted by over 85% of U.S. physicians and 300+ health systems. Doximity'"
   },
@@ -1911,5 +1911,75 @@
     "status": "new",
     "source": "Jooble France",
     "snippet": "...you’ll work alongside other data and software engineers to plan and architect Resend... ...data. This role is fully remote, based in the Americas or European..."
+  },
+  {
+    "id": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-engineer-part-time-french-english-france-318872",
+    "company": "Intetics 2",
+    "title": "Data Engineer (Part-Time | French & English)",
+    "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-engineer-part-time-french-english-france-318872",
+    "first_seen": "2026-12-23",
+    "status": "new",
+    "source": "Arbeitnow",
+    "snippet": "Intetics Inc. , a global technology company providing custom software application development, distributed professional teams, software product quality assessment, and “all-things-digital” solutions, is seeking an experienced Data Engineer to join our network of specialists for flexible, project-based cooperation. About the Client Our client is a large international organization operating across m"
+  },
+  {
+    "id": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-architect-part-time-french-english-france-190494",
+    "company": "Intetics 2",
+    "title": "Data Architect (Part-Time | French & English)",
+    "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-architect-part-time-french-english-france-190494",
+    "first_seen": "2026-12-23",
+    "status": "new",
+    "source": "Arbeitnow",
+    "snippet": "Intetics Inc. , a global technology company providing custom software application development, distributed professional teams, software product quality assessment, and “all-things-digital” solutions, is seeking an experienced Data Architect to join our network of specialists for flexible, project-based cooperation. About the Client Our client is a large international organization operating across "
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/pinterest-principal-engineer-big-data-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "company": "Pinterest",
+    "title": "Principal Engineer, Big Data Platform",
+    "url": "https://weworkremotely.com/remote-jobs/pinterest-principal-engineer-big-data-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "first_seen": "2026-12-23",
+    "status": "new",
+    "source": "We Work Remotely",
+    "snippet": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you "
+  },
+  {
+    "id": "jooble-fr-8321691051477562718",
+    "company": "Extia",
+    "title": "Data Engineer Senior / Ingénieur de données H/F",
+    "url": "https://fr.jooble.org/desc/8321691051477562718?ckey=data+engineer&rgn=32228&pos=9&groupId=81781&elckey=-9140831763431851754&p=1&aq=-1080357788471270295&cid=1206&jobAge=39&brelb=100&bscr=83.3034&scr=83.3034",
+    "first_seen": "2026-12-23",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Collaborer avec les Data Scientists au développement des modules d’analyse de donnée, Concevoir et construire des architectures de données, S'assurer..."
+  },
+  {
+    "id": "jooble-fr--4450073728219764071",
+    "company": "Zenika",
+    "title": "Consultant Data Engineer IA - F/H/X",
+    "url": "https://fr.jooble.org/desc/-4450073728219764071?ckey=data+engineer&rgn=32228&pos=26&groupId=81781&elckey=-9140831763431851754&p=1&aq=-1080357788471270295&cid=1206&jobAge=63&brelb=100&bscr=59.88868&scr=59.88868",
+    "first_seen": "2026-12-23",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Et si ton prochain projet Data te permettait d'industrialiser l'IA jusqu'en production ? Chez Zenika, tu conçois et industrialises les plateformes de..."
+  },
+  {
+    "id": "jooble-fr--1105821091348674050",
+    "company": "Urban Linker",
+    "title": "Data Engineer (2/6 ans xp) #MEDTECH #DATA #STARTUP - H/F",
+    "url": "https://fr.jooble.org/desc/-1105821091348674050?ckey=data+engineer+full+remote&rgn=0&pos=49&groupId=1139180102&elckey=-9124049788004392016&p=1&aq=-4877037368998936816&cid=1206&jobAge=10&brelb=100&bscr=157.25975&scr=157.25975",
+    "first_seen": "2026-12-23",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...données, le CTO recherche son dernier Data Engineer afin de renforcer ses équipes !... ...du Navigo ~ RTT ~ Matos ~ Remote (2/3 jours semaines) + horaire..."
+  },
+  {
+    "id": "jooble-be-1650784666162831956",
+    "company": "LILT (Production)",
+    "title": "Data Engineer",
+    "url": "https://be.jooble.org/desc/1650784666162831956?ckey=data+engineer+remote&rgn=0&pos=15&groupId=1477433746&elckey=3708911105084592829&p=1&aq=-667927922975326897&cid=124&jobAge=183&relb=100&brelb=100&bscr=5401.6313&scr=5401.6313",
+    "first_seen": "2026-12-23",
+    "status": "new",
+    "source": "Jooble Belgique",
+    "snippet": "...that, since 2016, has been innovating the data analytics market in ways no-one else can.... .... Collaborating and constantly engineering better and better solutions. What you'll... ...Jenkins Docker Job details Location: Remote, from Belgium Experience: 2–5 years..."
   }
 ]
