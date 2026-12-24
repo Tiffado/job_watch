@@ -1981,5 +1981,51 @@
     "status": "new",
     "source": "Jooble Belgique",
     "snippet": "...that, since 2016, has been innovating the data analytics market in ways no-one else can.... .... Collaborating and constantly engineering better and better solutions. What you'll... ...Jenkins Docker Job details Location: Remote, from Belgium Experience: 2–5 years..."
+  },
+  {
+    "id": "https://jobs.lever.co/jobgether/68cfe0bb-2c7d-4717-821a-e7dc67ed8cd1",
+    "company": "Jobgether",
+    "title": "Principal Data Engineer",
+    "url": "https://jobs.lever.co/jobgether/68cfe0bb-2c7d-4717-821a-e7dc67ed8cd1",
+    "first_seen": "2026-12-24",
+    "status": "new"
+  },
+  {
+    "id": "https://jobs.lever.co/jobgether/67eda0b6-9c33-40ab-99dd-d405d64c1965",
+    "company": "Jobgether",
+    "title": "Data Engineer, Senior [full remote from EU or BR]",
+    "url": "https://jobs.lever.co/jobgether/67eda0b6-9c33-40ab-99dd-d405d64c1965",
+    "first_seen": "2026-12-24",
+    "status": "new"
+  },
+  {
+    "id": "https://jobicy.com/jobs/170902-206840-data-architect-snr",
+    "company": "Orion Innovation",
+    "title": "206840 - Data Architect-Snr",
+    "url": "https://jobicy.com/jobs/170902-206840-data-architect-snr",
+    "first_seen": "2026-12-24",
+    "status": "new",
+    "source": "Jobicy",
+    "snippet": "Orion Innovation is a premier, award-winning, global business and technology services firm. Orion delivers game-changing business transformation and product development rooted in digital strategy, experience design, and engineering, with a unique combination of agility, scale, and maturity. We work with a wide range of clients across many industries including financial services, professional servi"
+  },
+  {
+    "id": "jooble-fr--2163048214280030481",
+    "company": "Groupagora",
+    "title": "Data Engineer H/F",
+    "url": "https://fr.jooble.org/desc/-2163048214280030481?ckey=data+engineer&rgn=32228&pos=4&groupId=81781&elckey=4722703557308959483&p=1&aq=-1421109844962679698&cid=1206&jobAge=15&brelb=100&bscr=82.11644&scr=82.11644",
+    "first_seen": "2026-12-24",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...métier. En vue de ses missions de 2027, GroupAgora recherche à Lille un data engineer pour construire les plateformes qui alimentent ces décisions, et..."
+  },
+  {
+    "id": "jooble-fr--6961827745804619218",
+    "company": "Néo-Soft",
+    "title": "Data Engineer F/H",
+    "url": "https://fr.jooble.org/desc/-6961827745804619218?ckey=data+engineer&rgn=32228&pos=14&groupId=81781&elckey=4722703557308959483&p=1&aq=-1421109844962679698&cid=1206&jobAge=15&brelb=100&bscr=80.071014&scr=80.071014",
+    "first_seen": "2026-12-24",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "Nous recherchons pour intégrer notre agence lilloise un(e) Data Engineer. Vous aiderez les clients à consolider un patrimoine Data responsable. 🎯 Vos..."
   }
 ]
