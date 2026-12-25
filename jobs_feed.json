@@ -781,7 +781,7 @@
     "title": "Sr Data Platform Engineer",
     "url": "https://job-boards.greenhouse.io/dataiku/jobs/6270038004",
     "first_seen": "2026-12-01",
-    "status": "expired"
+    "status": "new"
   },
   {
     "id": "https://jobs.lever.co/jobgether/f48601b3-57a9-4106-a13c-dbf1a5a9657c",
@@ -1918,7 +1918,7 @@
     "title": "Data Engineer (Part-Time | French & English)",
     "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-engineer-part-time-french-english-france-318872",
     "first_seen": "2026-12-23",
-    "status": "new",
+    "status": "expired",
     "source": "Arbeitnow",
     "snippet": "Intetics Inc. , a global technology company providing custom software application development, distributed professional teams, software product quality assessment, and “all-things-digital” solutions, is seeking an experienced Data Engineer to join our network of specialists for flexible, project-based cooperation. About the Client Our client is a large international organization operating across m"
   },
@@ -1928,7 +1928,7 @@
     "title": "Data Architect (Part-Time | French & English)",
     "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-architect-part-time-french-english-france-190494",
     "first_seen": "2026-12-23",
-    "status": "new",
+    "status": "expired",
     "source": "Arbeitnow",
     "snippet": "Intetics Inc. , a global technology company providing custom software application development, distributed professional teams, software product quality assessment, and “all-things-digital” solutions, is seeking an experienced Data Architect to join our network of specialists for flexible, project-based cooperation. About the Client Our client is a large international organization operating across "
   },
@@ -1938,7 +1938,7 @@
     "title": "Principal Engineer, Big Data Platform",
     "url": "https://weworkremotely.com/remote-jobs/pinterest-principal-engineer-big-data-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
     "first_seen": "2026-12-23",
-    "status": "new",
+    "status": "expired",
     "source": "We Work Remotely",
     "snippet": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you "
   },
@@ -2027,5 +2027,35 @@
     "status": "new",
     "source": "Jooble France",
     "snippet": "Nous recherchons pour intégrer notre agence lilloise un(e) Data Engineer. Vous aiderez les clients à consolider un patrimoine Data responsable. 🎯 Vos..."
+  },
+  {
+    "id": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-data-engineer-paris-60367",
+    "company": "European Dynamics",
+    "title": "Data Engineer",
+    "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-data-engineer-paris-60367",
+    "first_seen": "2026-12-25",
+    "status": "new",
+    "source": "Arbeitnow",
+    "snippet": "We currently have a vacancy for a Data Engineer fluent in English, to offer his/her services as an expert remotely (within EU) . In the context of the first assignment, the successful candidate will be integrated in the Development team of the company that will closely cooperate with a major client’s IT team. Your tasks Develop and maintain data pipelines, data marts, ETL processes, data transform"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/bitwarden-senior-database-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "company": "Bitwarden",
+    "title": "Senior Database Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/bitwarden-senior-database-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "first_seen": "2026-12-25",
+    "status": "new",
+    "source": "We Work Remotely",
+    "snippet": "Headquarters: US Remote Bitwarden is the trusted identity security leader for millions of users worldwide, empowering enterprises, developers, and individuals to securely manage and share sensitive information anywhere. Bitwarden makes it easy for all users to extend robust security across their devices with password management, secrets management, and passwordless and passkey innovations. The com"
+  },
+  {
+    "id": "jooble-fr-1326148134627850631",
+    "company": "Back Market",
+    "title": "Experienced Data Engineer",
+    "url": "https://fr.jooble.org/desc/1326148134627850631?ckey=data+engineer+full+remote&rgn=0&pos=38&groupId=1139180102&elckey=-4047908356210289635&p=1&aq=9199663033176108317&cid=1206&jobAge=15&brelb=100&bscr=156.30363&scr=156.30363",
+    "first_seen": "2026-12-25",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...representatives to our software engineer, every individual at... ...engineers. The Data Platform team’s role... ...environment, with 2 remote days a week and 1..."
   }
 ]
