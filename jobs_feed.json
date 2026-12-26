@@ -709,7 +709,7 @@
     "title": "Software Developer - Data Security F/H/N",
     "url": "https://careers.ovhcloud.com/job/ROUBAIX-Software-Developer-Data-Security-FHN-59100/1451553133/",
     "first_seen": "2026-11-23",
-    "status": "new"
+    "status": "expired"
   },
   {
     "id": "https://jobs.ashbyhq.com/backmarket/3f405891-e2e9-4943-877d-f9c97096908e",
@@ -1830,7 +1830,7 @@
     "title": "Senior Software Engineer, Data Pipeline",
     "url": "https://jobicy.com/jobs/155730-senior-software-engineer-data-pipeline",
     "first_seen": "2026-12-19",
-    "status": "new",
+    "status": "expired",
     "source": "Jobicy",
     "snippet": "Bloomreach is building the world’s premier agentic platform for personalization.We’re revolutionizing how businesses connect with their customers, building and deploying AI agents to personalize the entire customer journey. We're taking autonomous search mainstream, making product discovery more intuitive and conversational for customers, and more profitable for businesses. We’re making conversati"
   },
@@ -2057,5 +2057,15 @@
     "status": "new",
     "source": "Jooble France",
     "snippet": "...representatives to our software engineer, every individual at... ...engineers. The Data Platform team’s role... ...environment, with 2 remote days a week and 1..."
+  },
+  {
+    "id": "jooble-fr--4497589041652645892",
+    "company": "Backmarket",
+    "title": "Experienced Data Engineer",
+    "url": "https://fr.jooble.org/desc/-4497589041652645892?ckey=data+engineer+full+remote&rgn=0&pos=12&groupId=1139180102&elckey=-8984625969636543981&p=1&aq=-5962454165950782099&cid=1206&jobAge=39&brelb=100&bscr=323.65497&scr=323.65497",
+    "first_seen": "2026-12-26",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...The Data Platform team’s role is to... ...teams. As a Data Engineer within this... ...details Location: Remote, from France... ...type: Full- time Languages..."
   }
 ]
