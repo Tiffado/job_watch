@@ -2044,7 +2044,7 @@
     "title": "Senior Database Engineer",
     "url": "https://weworkremotely.com/remote-jobs/bitwarden-senior-database-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
     "first_seen": "2026-12-25",
-    "status": "new",
+    "status": "expired",
     "source": "We Work Remotely",
     "snippet": "Headquarters: US Remote Bitwarden is the trusted identity security leader for millions of users worldwide, empowering enterprises, developers, and individuals to securely manage and share sensitive information anywhere. Bitwarden makes it easy for all users to extend robust security across their devices with password management, secrets management, and passwordless and passkey innovations. The com"
   },
@@ -2067,5 +2067,15 @@
     "status": "new",
     "source": "Jooble France",
     "snippet": "...The Data Platform team’s role is to... ...teams. As a Data Engineer within this... ...details Location: Remote, from France... ...type: Full- time Languages..."
+  },
+  {
+    "id": "https://jobicy.com/jobs/171818-senior-data-engineer-18",
+    "company": "Nebius",
+    "title": "Senior Data Engineer",
+    "url": "https://jobicy.com/jobs/171818-senior-data-engineer-18",
+    "first_seen": "2026-12-27",
+    "status": "new",
+    "source": "Jobicy",
+    "snippet": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From…"
   }
 ]
