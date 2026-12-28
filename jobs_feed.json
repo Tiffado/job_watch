@@ -2077,5 +2077,35 @@
     "status": "new",
     "source": "Jobicy",
     "snippet": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From…"
+  },
+  {
+    "id": "https://jobicy.com/jobs/172421-platform-engineer-database-2",
+    "company": "Supabase",
+    "title": "Platform Engineer - Database",
+    "url": "https://jobicy.com/jobs/172421-platform-engineer-database-2",
+    "first_seen": "2026-12-28",
+    "status": "new",
+    "source": "Jobicy",
+    "snippet": "We're looking for a Platform Database Engineer to join our team to drive improvements to our internal databases. The focus of this role is around owning stability and deployment of our internal databases. Supabase’s internal databases are the backbone of our service offerings. You will play a critical role in architecture and optimizations of the…"
+  },
+  {
+    "id": "https://jobicy.com/jobs/172418-database-support-engineer-emea-2",
+    "company": "Supabase",
+    "title": "Database Support Engineer (EMEA)",
+    "url": "https://jobicy.com/jobs/172418-database-support-engineer-emea-2",
+    "first_seen": "2026-12-28",
+    "status": "new",
+    "source": "Jobicy",
+    "snippet": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We’re looking for an experienced Database Support Engineer to join our Support Team and…"
+  },
+  {
+    "id": "jooble-fr--1482514143062950346",
+    "company": "Converteo",
+    "title": "Senior Data Engineer H/F - CDI",
+    "url": "https://fr.jooble.org/desc/-1482514143062950346?ckey=data+engineer+full+remote&rgn=0&pos=20&groupId=1139180102&elckey=-8730699029168314997&p=1&aq=5095382570535552001&cid=1206&jobAge=1&brelb=100&bscr=312.75214&scr=312.75214",
+    "first_seen": "2026-12-28",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...clients grâce à la Data, l'IA et l'... ...activité Platform Engineering, qui est... ...développement full stack et la gouvernance... ...travailler en remote + participation..."
   }
 ]
