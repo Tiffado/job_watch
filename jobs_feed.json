@@ -2034,7 +2034,7 @@
     "title": "Data Engineer",
     "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-data-engineer-paris-60367",
     "first_seen": "2026-12-25",
-    "status": "new",
+    "status": "expired",
     "source": "Arbeitnow",
     "snippet": "We currently have a vacancy for a Data Engineer fluent in English, to offer his/her services as an expert remotely (within EU) . In the context of the first assignment, the successful candidate will be integrated in the Development team of the company that will closely cooperate with a major client’s IT team. Your tasks Develop and maintain data pipelines, data marts, ETL processes, data transform"
   },
@@ -2107,5 +2107,35 @@
     "status": "new",
     "source": "Jooble France",
     "snippet": "...clients grâce à la Data, l'IA et l'... ...activité Platform Engineering, qui est... ...développement full stack et la gouvernance... ...travailler en remote + participation..."
+  },
+  {
+    "id": "jooble-fr-4547011710801116720",
+    "company": "Forums Talents Handicap",
+    "title": "Data Engineer confirmé(e)- Développement ETL - Services Financiers - Lille",
+    "url": "https://fr.jooble.org/desc/4547011710801116720?ckey=data+engineer&rgn=32228&pos=4&groupId=81781&elckey=3102778022536412649&p=1&aq=1956704021218370366&cid=1206&jobAge=15&brelb=110&bscr=80.538055&scr=80.538055",
+    "first_seen": "2026-12-30",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...sein d'une équipe Agile, accompagné par un chef de projet, en tant que Data Engineer et dans le cadre de nos projets de data management, vous intervenez..."
+  },
+  {
+    "id": "jooble-fr-9095583135903598149",
+    "company": "Actimage",
+    "title": "Data Engineer Talend - H/F",
+    "url": "https://fr.jooble.org/desc/9095583135903598149?ckey=data+engineer&rgn=32228&pos=9&groupId=81781&elckey=3102778022536412649&p=1&aq=1956704021218370366&cid=1206&jobAge=190&brelb=100&bscr=80.538055&scr=80.538055",
+    "first_seen": "2026-12-30",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "DESCRIPTION DU POSTE : LE VÔTRE ? Êtes-vous passionné(e) par les projets innovants ? Si vous avez de l’ingéniosité, de l’imagination et de la détermination..."
+  },
+  {
+    "id": "jooble-be-3789043337472340310",
+    "company": "Quantexa",
+    "title": "Data Engineer",
+    "url": "https://be.jooble.org/desc/3789043337472340310?ckey=data+engineer+remote&rgn=0&pos=6&groupId=1477433746&elckey=-7625744649243053352&p=1&aq=-6922271481654607741&cid=124&jobAge=351&relb=100&brelb=100&bscr=5223.381&scr=5223.381",
+    "first_seen": "2026-12-30",
+    "status": "new",
+    "source": "Jooble Belgique",
+    "snippet": "...that, since 2016, has been innovating the data analytics market in ways no-one else can.... .... Collaborating and constantly engineering better and better solutions. What you'll... ...Jenkins Docker Job details Location: Remote, from Belgium Experience: 1.5–5 years..."
   }
 ]
