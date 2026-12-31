@@ -2074,7 +2074,7 @@
     "title": "Senior Data Engineer",
     "url": "https://jobicy.com/jobs/171818-senior-data-engineer-18",
     "first_seen": "2026-12-27",
-    "status": "new",
+    "status": "expired",
     "source": "Jobicy",
     "snippet": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From…"
   },
@@ -2137,5 +2137,51 @@
     "status": "new",
     "source": "Jooble Belgique",
     "snippet": "...that, since 2016, has been innovating the data analytics market in ways no-one else can.... .... Collaborating and constantly engineering better and better solutions. What you'll... ...Jenkins Docker Job details Location: Remote, from Belgium Experience: 1.5–5 years..."
+  },
+  {
+    "id": "https://job-boards.eu.greenhouse.io/decathlontechnology/jobs/5091001101",
+    "company": "Decathlon Technology",
+    "title": "Operation Leader - Data & AI Platform",
+    "url": "https://job-boards.eu.greenhouse.io/decathlontechnology/jobs/5091001101",
+    "first_seen": "2026-12-31",
+    "status": "new"
+  },
+  {
+    "id": "https://jobs.lever.co/jobgether/5caa9fb2-157c-4292-bae1-aa730cf37df0",
+    "company": "Jobgether",
+    "title": "Senior Data Engineer",
+    "url": "https://jobs.lever.co/jobgether/5caa9fb2-157c-4292-bae1-aa730cf37df0",
+    "first_seen": "2026-12-31",
+    "status": "new"
+  },
+  {
+    "id": "jooble-fr--4405860604611956612",
+    "company": "Mirakllabs",
+    "title": "Data Platform Engineer (CDI)",
+    "url": "https://fr.jooble.org/desc/-4405860604611956612?ckey=data+engineer+full+remote&rgn=0&pos=1&groupId=1139180102&elckey=6073190413357629380&p=1&aq=8433797330004990683&cid=1206&jobAge=40&brelb=100&bscr=333.8753&scr=333.8753",
+    "first_seen": "2026-12-31",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "... Data Platform Engineer (CDI) at Mirakllabs. AI Inference Platform... ...Location: Remote, from France Experience... ...Employment type: Full- time Languages:..."
+  },
+  {
+    "id": "jooble-fr--3274825842272786906",
+    "company": "Ascentis Technologies",
+    "title": "Client-Facing Data Engineer: Python & AI Pipelines (Remote)",
+    "url": "https://fr.jooble.org/desc/-3274825842272786906?ckey=data+engineer+full+remote&rgn=0&pos=2&groupId=1139180102&elckey=6073190413357629380&p=1&aq=8433797330004990683&cid=1206&jobAge=64&brelb=100&bscr=331.96793&scr=331.96793",
+    "first_seen": "2026-12-31",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Forward Deployed Engineer to bridge client aircraft data into a reliable,... ...Location: Remote, from France... ...Employment type: Full- time Languages..."
+  },
+  {
+    "id": "jooble-fr-9184428678159767860",
+    "company": "Mirakllabs",
+    "title": "Senior Data Platform Engineer (CDI)",
+    "url": "https://fr.jooble.org/desc/9184428678159767860?ckey=data+engineer+full+remote&rgn=0&pos=6&groupId=1139180102&elckey=6073190413357629380&p=1&aq=8433797330004990683&cid=1206&jobAge=40&brelb=100&bscr=327.0149&scr=327.0149",
+    "first_seen": "2026-12-31",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Senior Data Platform Engineer (CDI) at Mirakllabs. Own the AI... ...details Location: Remote, from France... ...Employment type: Full- time Languages:..."
   }
 ]
