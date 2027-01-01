@@ -1988,7 +1988,7 @@
     "title": "Principal Data Engineer",
     "url": "https://jobs.lever.co/jobgether/68cfe0bb-2c7d-4717-821a-e7dc67ed8cd1",
     "first_seen": "2026-12-24",
-    "status": "new"
+    "status": "expired"
   },
   {
     "id": "https://jobs.lever.co/jobgether/67eda0b6-9c33-40ab-99dd-d405d64c1965",
@@ -1996,7 +1996,7 @@
     "title": "Data Engineer, Senior [full remote from EU or BR]",
     "url": "https://jobs.lever.co/jobgether/67eda0b6-9c33-40ab-99dd-d405d64c1965",
     "first_seen": "2026-12-24",
-    "status": "new"
+    "status": "expired"
   },
   {
     "id": "https://jobicy.com/jobs/170902-206840-data-architect-snr",
@@ -2183,5 +2183,65 @@
     "status": "new",
     "source": "Jooble France",
     "snippet": "...Senior Data Platform Engineer (CDI) at Mirakllabs. Own the AI... ...details Location: Remote, from France... ...Employment type: Full- time Languages:..."
+  },
+  {
+    "id": "https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/operation-leader-data-ai-platform-paris-paris-villeneuve-dascq-nord-107521",
+    "company": "Junior Data Scientist - Downstream Demand Forecast - Value Chain ...",
+    "title": "Operation Leader - Data & AI Platform",
+    "url": "https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/operation-leader-data-ai-platform-paris-paris-villeneuve-dascq-nord-107521",
+    "first_seen": "2027-01-01",
+    "status": "new",
+    "source": "Arbeitnow",
+    "snippet": "Context Artificial Intelligence is at the core of Decathlon’s Mission and Vision 2035. Its use is rapidly accelerating across the company and represents major transformation opportunities: simplifying and standardizing everyday actions, optimizing and enhancing individual performance, and reinventing and transforming Decathlon’s business activities. The company aims to frame AI-related practices t"
+  },
+  {
+    "id": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/operation-leader-data-ai-platform-paris-paris-villeneuve-dascq-nord-345451",
+    "company": "Decathlontechnology",
+    "title": "Operation Leader - Data & AI Platform",
+    "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/operation-leader-data-ai-platform-paris-paris-villeneuve-dascq-nord-345451",
+    "first_seen": "2027-01-01",
+    "status": "new",
+    "source": "Arbeitnow",
+    "snippet": "Context Artificial Intelligence is at the core of Decathlon’s Mission and Vision 2035. Its use is rapidly accelerating across the company and represents major transformation opportunities: simplifying and standardizing everyday actions, optimizing and enhancing individual performance, and reinventing and transforming Decathlon’s business activities. The company aims to frame AI-related practices t"
+  },
+  {
+    "id": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "company": "Sezzle",
+    "title": "Senior Database Reliability Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "first_seen": "2027-01-01",
+    "status": "new",
+    "source": "We Work Remotely",
+    "snippet": "Headquarters: Brazil, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming paymen"
+  },
+  {
+    "id": "jooble-fr-5836387847979237009",
+    "company": "ICSIS",
+    "title": "Data Engineer",
+    "url": "https://fr.jooble.org/desc/5836387847979237009?ckey=data+engineer&rgn=32228&pos=14&groupId=81781&elckey=-7901832483589100846&p=1&aq=-7992440173392178032&cid=1206&jobAge=64&brelb=100&bscr=79.75296&scr=79.75296",
+    "first_seen": "2027-01-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...expérience utilisateur et la productivité - Transformer des données issues du Data What you need SQL Python Snowflake dbt Airflow GCP..."
+  },
+  {
+    "id": "jooble-fr-2102667332965552644",
+    "company": "viveris",
+    "title": "Data Engineer Flux H/F",
+    "url": "https://fr.jooble.org/desc/2102667332965552644?ckey=data+engineer&rgn=32228&pos=28&groupId=81781&elckey=-7901832483589100846&p=1&aq=-7992440173392178032&cid=1206&jobAge=16&brelb=100&bscr=78.731346&scr=78.731346",
+    "first_seen": "2027-01-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "offres d’emploi / Systèmes d'information et transformation digitale Data Engineer Flux H/F CDI / FRANCE Hauts-De-France / Lille Postuler Viveris est un..."
+  },
+  {
+    "id": "jooble-fr--2099747151460341985",
+    "company": "Mirakl - Labs",
+    "title": "Data Platform Engineer (CDI)",
+    "url": "https://fr.jooble.org/desc/-2099747151460341985?ckey=data+engineer+full+remote&rgn=0&pos=47&groupId=1139180102&elckey=2124404909718631692&p=1&aq=3396046776184959148&cid=1206&jobAge=64&brelb=100&bscr=156.17993&scr=156.17993",
+    "first_seen": "2027-01-01",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...committed to our clients' success Data Platform Engineer (CDI) This is a permanent... ...our Bordeaux office, with one remote day per week. 1. The Team..."
   }
 ]
