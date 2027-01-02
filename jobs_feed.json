@@ -2210,7 +2210,7 @@
     "title": "Senior Database Reliability Engineer",
     "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
     "first_seen": "2027-01-01",
-    "status": "new",
+    "status": "expired",
     "source": "We Work Remotely",
     "snippet": "Headquarters: Brazil, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming paymen"
   },
@@ -2243,5 +2243,45 @@
     "status": "new",
     "source": "Jooble France",
     "snippet": "...committed to our clients' success Data Platform Engineer (CDI) This is a permanent... ...our Bordeaux office, with one remote day per week. 1. The Team..."
+  },
+  {
+    "id": "jooble-fr-7015787282708414161",
+    "company": "Asap Technologies",
+    "title": "Data Engineer GCP BigQuery Airflow - Lille, France",
+    "url": "https://fr.jooble.org/desc/7015787282708414161?ckey=data+engineer&rgn=32228&pos=19&groupId=81781&elckey=-5016990772019388525&p=1&aq=1187596819446174091&cid=1206&jobAge=39&brelb=100&bscr=78.777115&scr=78.777115",
+    "first_seen": "2027-01-02",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...A leading private company in France is hiring a Data Engineer for an immediate start in Lille. The position focuses on Google Cloud Platform technologies..."
+  },
+  {
+    "id": "jooble-fr-9055763810274435079",
+    "company": "Asap Technologies",
+    "title": "Data Engineer GCP",
+    "url": "https://fr.jooble.org/desc/9055763810274435079?ckey=data+engineer&rgn=32228&pos=24&groupId=81781&elckey=-5016990772019388525&p=1&aq=1187596819446174091&cid=1206&jobAge=39&brelb=100&bscr=77.99006&scr=77.99006",
+    "first_seen": "2027-01-02",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...Apply for the position of Data Engineer GCP. The required qualification is Bachelor. This role is within the Information Technology industry. A bachelor..."
+  },
+  {
+    "id": "jooble-fr-5498958385869860835",
+    "company": "Alpheva AI",
+    "title": "Senior Data Platform Engineer",
+    "url": "https://fr.jooble.org/desc/5498958385869860835?ckey=data+engineer+full+remote&rgn=0&pos=32&groupId=1139180102&elckey=322080025878824549&p=1&aq=4815662903778068213&cid=1206&jobAge=2775&brelb=100&bscr=163.11974&scr=163.11974",
+    "first_seen": "2027-01-02",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "...architectures, lakehouse design, data contracts, orchestration, lineage,... ...comparable modern data-platform patterns. Remote, project-based contract work...."
+  },
+  {
+    "id": "jooble-fr-4966965356413792719",
+    "company": "Mirakllabs",
+    "title": "Data Platform Engineer",
+    "url": "https://fr.jooble.org/desc/4966965356413792719?ckey=data+engineer+full+remote&rgn=0&pos=13&groupId=1139180102&elckey=322080025878824549&p=1&aq=4815662903778068213&cid=1206&jobAge=87&brelb=100&bscr=320.15472&scr=320.15472",
+    "first_seen": "2027-01-02",
+    "status": "new",
+    "source": "Jooble France",
+    "snippet": "... Data Platform Engineer at Mirakllabs. AI Inference Platform:... ...details Location: Remote, from France... ...Employment type: Full- time Languages:..."
   }
 ]
